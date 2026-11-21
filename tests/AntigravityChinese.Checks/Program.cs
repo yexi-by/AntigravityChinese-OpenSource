@@ -19,6 +19,7 @@ var checks = new (string Name, Action Run)[]
     ("快捷键命令和分类仅在显示处汉化，默认搜索提示不覆盖自定义内容", CheckShortcutDisplay),
     ("2.33.0 的 PR 概览、查找命令和 PDF 文本选择可正确汉化", Check2330Display),
     ("2.33.0 漏翻补齐与双重翻译冲突修复", Check2330CoverageAndFixes),
+    ("2.34.0 的 MCP 应用标签和子智能体提示保留动态标题", Check2340Display),
     ("新版命令描述、局部配额与复数后缀等 2.32.1 回归修复", Check2321Regressions),
     ("未知版本安装、重复汉化和恢复保持资源完整", CheckInstall),
     ("写入失败回滚，更新后拒绝旧备份覆盖", CheckRecovery),
@@ -194,6 +195,35 @@ static void Check2330CoverageAndFixes()
         v.GetProperty("eyebrow").GetString() == "精选" && v.GetProperty("eyebrowOther").GetString() == "Custom Shelf", "按钮/选项卡/侧栏空状态/项目菜单/精选眉标未正确汉化。");
     Assert(v.GetProperty("quota5h").GetString() == "5 小时额度已使用部分，将在 3 小时 43 分钟后完全重置。" &&
         v.GetProperty("planUltra").GetString() == "你已订阅最高级别的 Google AI 套餐。", "5 小时配额或 Ultra 套餐说明未汉化。");
+}
+static void Check2340Display()
+{
+    const string code = """
+    const panel={hasSidebar:false,accessibilityLabel:'MCP App',getTabTitle:a=>a.type!=='mcpAppView'?'MCP App':a.mcpAppView.title||a.mcpAppView.toolName,getTabIcon:()=> 'extension'};
+    function hint(title,subtitle){return title&&subtitle?`Open Subagent: ${title} (${subtitle})`:`Open Subagent: ${title||subtitle}`;}
+    console.log(JSON.stringify({
+      label:panel.accessibilityLabel,fallback:panel.getTabTitle({}),
+      title:panel.getTabTitle({type:'mcpAppView',mcpAppView:{title:'MCP App'}}),
+      tool:panel.getTabTitle({type:'mcpAppView',mcpAppView:{toolName:'get_data'}}),
+      hint:hint('Read Docs','Research'),simpleHint:hint('Search')
+    }));
+    """;
+    var translations = new Dictionary<string, string>
+    {
+        ["MCP App"] = "MCP 应用",
+        ["Open Subagent: ⟪AGC0⟫ (⟪AGC1⟫)"] = "打开子智能体：⟪AGC0⟫（⟪AGC1⟫）",
+        ["Open Subagent: ⟪AGC0⟫"] = "打开子智能体：⟪AGC0⟫"
+    };
+    var texts = JavaScriptUi.Extract(code, "web/main.js").SelectMany(g => g.Texts).ToList();
+    var map = texts.DistinctBy(t => t.Key).ToDictionary(t => t.Key, t => translations[t.Source]);
+    using var result = JsonDocument.Parse(Node(JavaScriptUi.Apply(code, texts, map)));
+    var value = result.RootElement;
+    Assert(value.GetProperty("label").GetString() == "MCP 应用" &&
+        value.GetProperty("fallback").GetString() == "MCP 应用" &&
+        value.GetProperty("title").GetString() == "MCP App" &&
+        value.GetProperty("tool").GetString() == "get_data", "MCP 应用标签漏译，或改动了动态标题。");
+    Assert(value.GetProperty("hint").GetString() == "打开子智能体：Read Docs（Research）" &&
+        value.GetProperty("simpleHint").GetString() == "打开子智能体：Search", "子智能体提示漏译，或改动了动态标题。");
 }
 static void CheckJavaScript()
 {

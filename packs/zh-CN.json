@@ -71239,6 +71239,1870 @@
       "Kind": "ui/diff-mode",
       "Role": "subtitle",
       "Shape": "string"
+    },
+    {
+      "Key": "6a16766a2b1b505aab5981ed82d24044bfed0923dbbe9c5d56c00c4b9b6bd5f6",
+      "Source": "Telemetry is turned off for your account.",
+      "Translation": "你的账号已关闭遥测。",
+      "Kind": "ui/display-local",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "9ad2d105b7c5d7e84b9f241a8ae8bac57cc17a0c8d267b7b29ac14ce485c2ca0",
+      "Source": "This setting is turned off for your account.",
+      "Translation": "你的账号已关闭此设置。",
+      "Kind": "ui/display-local",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "575da776c0075e614703c995ae8c95768703bf203bf778f637dae2ec88ddcd19",
+      "Source": "Connected account",
+      "Translation": "已连接的账号",
+      "Kind": "ui/display-local",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "c6c4f240c66d68fd1fc66d50c5483190b924ade0a7c06e510d181bea2fcdcf10",
+      "Source": "Reconnect ⟪AGC0⟫",
+      "Translation": "重新连接 ⟪AGC0⟫",
+      "Kind": "ui/display-local",
+      "Role": "children",
+      "Shape": "template"
+    },
+    {
+      "Key": "1846658ef0e9e250a56a61230b707056561329b43ce0c0c3c6ad4b05ef0ec5aa",
+      "Source": "Reconnect account",
+      "Translation": "重新连接账号",
+      "Kind": "ui/display-local",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "e544553a09d944939ea2ae9a777fab181a3d007d254c53112979088025c01ed4",
+      "Source": "Disconnect ⟪AGC0⟫",
+      "Translation": "断开 ⟪AGC0⟫",
+      "Kind": "ui/display-local",
+      "Role": "children",
+      "Shape": "template"
+    },
+    {
+      "Key": "319248b2844ed69864de5a5819a124ddf5ca42721c94865abcc53a685c5e3302",
+      "Source": "Disconnect account",
+      "Translation": "断开账号连接",
+      "Kind": "ui/display-local",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "12ba318715c641ada782859467e4ba603d9727d0a71cbd3a2440cebd85c4a2ee",
+      "Source": "All",
+      "Translation": "全部",
+      "Kind": "ui/display-local",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "097f6f6030b6c71f5981d478d7f3ccb2e02caf0ecd4a568af194563ca7b924bf",
+      "Source": "Queued messages",
+      "Translation": "排队消息",
+      "Kind": "ui/setting",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "509af525851b34a1b9b3831d302cd2e0b9aec877d34424bf76bd81ff14d7696b",
+      "Source": "Enter to send",
+      "Translation": "按 Enter 发送",
+      "Kind": "ui/setting",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "6c7479b60449eced71be7fe50197bf96fc12179e54cf70de173d5224c9aaadc9",
+      "Source": "Send message",
+      "Translation": "发送消息",
+      "Kind": "ui/setting",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "1ddf8344ba261f62480fccbf290ac1ee65c389dbe2fdf0e7e8eff35014aed97d",
+      "Source": "Choose which key sends a message in the chat composer.",
+      "Translation": "选择在对话输入框中用哪个快捷键发送消息。",
+      "Kind": "ui/setting",
+      "Role": "description",
+      "Shape": "string"
+    },
+    {
+      "Key": "87985ea2b52e874d4626e671ded4d7c3f89d123589aeb9845ffc6e306a5318b8",
+      "Source": "Command setup script",
+      "Translation": "命令环境设置脚本",
+      "Kind": "ui/setting",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "fe6f35f284159bf361146d4e7581cb7b31114e8c2712bbf2e68cf32015afede4",
+      "Source": "Enable terminal sandbox",
+      "Translation": "启用终端沙盒",
+      "Kind": "ui/setting",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "646a780be24d6fa0363f4dab8d357a4ba863f4dc250d220a9caa893b0dca3a4e",
+      "Source": "Terminal command auto execution",
+      "Translation": "自动执行终端命令",
+      "Kind": "ui/setting",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "a73c853bbe62c22e63dfbdf6c35f558af0352006569ce92ea533663fe3210aff",
+      "Source": "Default workspace VCS",
+      "Translation": "默认工作区版本控制系统",
+      "Kind": "ui/setting",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "7716d18f21ea943e6fe0b17757d5c4254f3457bc275f633ff76326e125fc12c1",
+      "Source": "Default Cog repository",
+      "Translation": "默认 Cog 仓库",
+      "Kind": "ui/setting",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "df4993418c9b8d57c16e6201cf7e3d69030e0445e37f7a1214302baddd4ed56e",
+      "Source": "Default Cog branch / ref",
+      "Translation": "默认 Cog 分支或引用",
+      "Kind": "ui/setting",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "541d5e110dfb1658e6be3abb321c906c124c7c368b48ef69474088d5290c6112",
+      "Source": "Sync JJ worktrees to head",
+      "Translation": "将 JJ 工作树同步到 head",
+      "Kind": "ui/setting",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "8129ccf7ac112e5cfad35b99bd60504641f6b4e33bba2ed08e293a86a8c707b2",
+      "Source": "Press Cmd+Enter to send, Enter for a new line.",
+      "Translation": "按 Cmd+Enter 发送，按 Enter 换行。",
+      "Kind": "ui/component",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "7fda35354b388a815d3fb8bc39685ba2dbe624b7e961ca16b0bc5089a27ed834",
+      "Source": "Press Ctrl+Enter to send, Enter for a new line.",
+      "Translation": "按 Ctrl+Enter 发送，按 Enter 换行。",
+      "Kind": "ui/component",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "63af1bff7f76cc6ee215f230469f4f07763e48555f46d74f1ff4bfed211af61e",
+      "Source": "Press Enter to send, Shift+Enter for a new line.",
+      "Translation": "按 Enter 发送，按 Shift+Enter 换行。",
+      "Kind": "ui/component",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "6bdf6c6fa3a21614080501eb09dc83c07aa6536e8adc83f0ae93483de246b3df",
+      "Source": "Press Cmd+Enter to send, Enter for a new line.",
+      "Translation": "按 Cmd+Enter 发送，按 Enter 换行。",
+      "Kind": "ui/option-display",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "ba5496cae18d51b4de74502d16bce625599b6a6c6b181d7e7fb26a6f79a55e56",
+      "Source": "Press Ctrl+Enter to send, Enter for a new line.",
+      "Translation": "按 Ctrl+Enter 发送，按 Enter 换行。",
+      "Kind": "ui/option-display",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "59af4bb4b4f3195ee1d4fec9080ff26ba09911d49ed3ddedf402154aed6bd992",
+      "Source": "Press Enter to send, Shift+Enter for a new line.",
+      "Translation": "按 Enter 发送，按 Shift+Enter 换行。",
+      "Kind": "ui/option-display",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "557013648331fa73f93913af7226994dd31bce203386194e7033441cfeb28757",
+      "Source": "Input Box",
+      "Translation": "输入框",
+      "Kind": "ui/component",
+      "Role": "section-title",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "4d277c22dcdd789d79171becf0bf82de0481fe016c256f36a6d5f5445d0fd9db",
+      "Source": "Orchestrator Settings",
+      "Translation": "Orchestrator 设置",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "fa7675c142893777233b5c9b4718e741742650870a7a50c97fee312ab860df51",
+      "Source": "Choose the models Orchestrator uses. A larger, smarter orchestrator model with a faster, cheaper executor gives high quality for fewer tokens.",
+      "Translation": "选择 Orchestrator 使用的模型。让更强的模型负责规划，搭配更快、更经济的模型执行，可用更少的 tokens 获得高质量结果。",
+      "Kind": "ui/component",
+      "Role": "subtitle",
+      "Shape": "string"
+    },
+    {
+      "Key": "2e60fa1ee6708d4e10357ea254b0f59483dd7a41310ed78a17999d5c4e162b6e",
+      "Source": "Orchestrator Model",
+      "Translation": "规划模型",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "84bc815f04111b8d38aeede7a23af5e9f2d68882a6e8c74c3ba101298389e5b2",
+      "Source": "Plans the work, makes design decisions, and reviews the result. Pick a top-tier model. You can also pick one per conversation from the Orchestrator row in the model menu.",
+      "Translation": "制定计划、做出设计决策并审查结果。请选择高能力模型，也可在模型菜单的 Orchestrator 一栏为当前对话单独选择。",
+      "Kind": "ui/component",
+      "Role": "description",
+      "Shape": "string"
+    },
+    {
+      "Key": "8b9b77a65a7965365f6316230623fa54fc7403c6bfedf5cb33fb7115679320be",
+      "Source": "Executor Model",
+      "Translation": "执行模型",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "69aa9498e1cf3416bbb114dd0de31fd36a643a2860b773e99917bf6945b604af",
+      "Source": "Carries out the plan: searches, edits, builds, and tests. Pick a faster, cheaper model.",
+      "Translation": "执行计划，包括搜索、编辑、构建和测试。请选择更快、成本更低的模型。",
+      "Kind": "ui/component",
+      "Role": "description",
+      "Shape": "string"
+    },
+    {
+      "Key": "fae9854b9f49d846bc6a1d170d9bcbbd932676535cc40b5448e43f301471fa36",
+      "Source": "Automations",
+      "Translation": "自动化",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "3be519e616577065701bc16e0e11bc6b3da4c2eca85e2ee1c9ecf06c1af68de5",
+      "Source": "Select Sidebar Item 1",
+      "Translation": "选择侧栏第 1 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "b49ca102b19a490391ef233559b03f95f598fe6e0bd79cd275b1d43c5fa0d399",
+      "Source": "Select Sidebar Item 2",
+      "Translation": "选择侧栏第 2 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "919c01dbeb092721c7523e0e4462a8440283b8b973455600630fc984921a2bd0",
+      "Source": "Select Sidebar Item 3",
+      "Translation": "选择侧栏第 3 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "655b923dd3f616eeb833b90e1dd2dd1d92065affcadd6490224abe2ebc1e36b3",
+      "Source": "Select Sidebar Item 4",
+      "Translation": "选择侧栏第 4 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "c561af6c80c0fdd6accb2cf3849b3241a667a780aa2437c5641fedbefad4123d",
+      "Source": "Select Sidebar Item 5",
+      "Translation": "选择侧栏第 5 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "0b9b50156c203e5294cd80b488d9c93a74b6541735c5f3f3f20b95445d3e90ed",
+      "Source": "Select Sidebar Item 6",
+      "Translation": "选择侧栏第 6 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "d0801a97aeeb56f91b58afcf512754143907e03eeddd7c3302566c6938db8ae0",
+      "Source": "Select Sidebar Item 7",
+      "Translation": "选择侧栏第 7 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "9ae9f584c98f13dba254e0b2bcb722d16ab5bbf95509f52752e9bfd964dfff5f",
+      "Source": "Select Sidebar Item 8",
+      "Translation": "选择侧栏第 8 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "7d483d9a51bc88640ffc61de42d87cb4d279430583cad6553f0156739f54359f",
+      "Source": "Select Sidebar Item 9",
+      "Translation": "选择侧栏第 9 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "028d0124fc8c4ac8881a5c3268950f979463c448ed9a881c053c463c4c74c5ba",
+      "Source": "Automations",
+      "Translation": "自动化",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "0bd2d9951d50c65d536dd87dee0dcbcecf435641a314a9e44b94671d8e1a5b84",
+      "Source": "Select Sidebar Item 1",
+      "Translation": "选择侧栏第 1 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "6e2a7a87f396c86bf6350ae1bb1a3e2cecd1e865bda8d2b60680593124afe271",
+      "Source": "Select Sidebar Item 2",
+      "Translation": "选择侧栏第 2 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "4cf76576241b3492763b609c64427ea1835223db153b4a13fafd28476a031c7c",
+      "Source": "Select Sidebar Item 3",
+      "Translation": "选择侧栏第 3 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "5f878b1d3017dea653cd967f17b9ee00eed1b65db0334a63c1355cba65f11d14",
+      "Source": "Select Sidebar Item 4",
+      "Translation": "选择侧栏第 4 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "a6046e527c830ddd548eb8dfe81e34d4fee2ca6b554c2650a4f0fd2665a58412",
+      "Source": "Select Sidebar Item 5",
+      "Translation": "选择侧栏第 5 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "fc9382e159bb7cfe8844fe75d658091cc161a44cc15ed0505d6412fdb57193e7",
+      "Source": "Select Sidebar Item 6",
+      "Translation": "选择侧栏第 6 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "151d2c82cec7a2df09ad0f8ba03b67ac83725c43dbcb2f91293323ce5b5fb358",
+      "Source": "Select Sidebar Item 7",
+      "Translation": "选择侧栏第 7 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "73b86fea9d47462c7c4623887b24706eb57f9ece6f8f4348ab6166ff10c9f632",
+      "Source": "Select Sidebar Item 8",
+      "Translation": "选择侧栏第 8 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "a7c4a1ed611b18264dcd62b651cf14acbe5b466728e6476ed74f1d64012c5171",
+      "Source": "Select Sidebar Item 9",
+      "Translation": "选择侧栏第 9 项",
+      "Kind": "ui/component",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "b5faf4ccfadacb6d962e7b0d2b6a14c6bb0069b94a3be629bce77efe2f7f78cf",
+      "Source": "Press Cmd+Enter to send, Enter for a new line.",
+      "Translation": "按 Cmd+Enter 发送，按 Enter 换行。",
+      "Kind": "ui/span",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "33058438f41e06f3778d72773ae7439f066fd2eb8b7ffa12771604323db77ecf",
+      "Source": "Press Ctrl+Enter to send, Enter for a new line.",
+      "Translation": "按 Ctrl+Enter 发送，按 Enter 换行。",
+      "Kind": "ui/span",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "5ee3e83648af075b8f183c0dbecc924f071baa293ab6712102ce6e93f695a7d9",
+      "Source": "Press Enter to send, Shift+Enter for a new line.",
+      "Translation": "按 Enter 发送，按 Shift+Enter 换行。",
+      "Kind": "ui/span",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "cb965a76117e44e2e091d83bd4a61019e5c0737ee5b161aa82ca1c9f6bfde9ef",
+      "Source": "File reads",
+      "Translation": "读取文件",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "ba0e4c30ee54b1e190a99557708f92615ee94b9b676182dc6838c1b23267d9aa",
+      "Source": "File writes",
+      "Translation": "写入文件",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "371b6d7ce498eb86abf52892224f0b348941b9d84aaa1f83cb351938f48461dc",
+      "Source": "Terminal commands",
+      "Translation": "终端命令",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "64d989ebcf46f91c3ce8362617a747913255cb7b9100ccfd8ac415329046a96c",
+      "Source": "Commands outside sandbox",
+      "Translation": "在沙盒外执行命令",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "1ca0e8e8e78759760040e39946e0ba302d12209e9ebc7a5c461299447505e462",
+      "Source": "MCP tools",
+      "Translation": "MCP 工具",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "080f5825fdaf5a82cf4d06c10a2e1f7848f8c0864a2c60aad708ef9ce579b6f3",
+      "Source": "File access rules",
+      "Translation": "文件访问规则",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "b0d66ca269919d715e549c1cf2046e31f70d97b0ee9b6a4befd889ddd42181ae",
+      "Source": "Network access rules",
+      "Translation": "网络访问规则",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "e6a02623347cac869c2a283aa58bf408e6c26a79a4a5d5e687a951023384b423",
+      "Source": "Terminal commands",
+      "Translation": "终端命令",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "626affae558f1d65c042ddc76fecfde38b7fd487469b4be37c043a604fe3793a",
+      "Source": "Commands outside sandbox",
+      "Translation": "在沙盒外执行命令",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "e72bddcd941c35b8020b2211daca7fc825cce92cfda995593a7443466e6105ae",
+      "Source": "MCP tools",
+      "Translation": "MCP 工具",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "4a6b885ba8347ae865b8e57c826e223e3102d1c801dff62e36829cb62c1f6598",
+      "Source": "Tool permissions",
+      "Translation": "工具权限",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "86e4d30979894dccf7f8349efe9d4f4fd2131d43aad4dde4a4402a6a135b5f6a",
+      "Source": "Terminal command auto execution",
+      "Translation": "自动执行终端命令",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "6d23c50a438883fc8861763c20f475e8311ed8861509d898e96b0ca590993577",
+      "Source": "Enable sandbox mode",
+      "Translation": "启用沙盒模式",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "a7bda9d2d854fc57cf8e684dc1b944db7bfab2fa2f998ffcd6570030e3f242a1",
+      "Source": "Enable sandbox mode",
+      "Translation": "启用沙盒模式",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "78f30add1887d135a7a4b867c325ff7e3d2092bdc3e93fe9759e49e8bc0dc0f4",
+      "Source": "Security preset",
+      "Translation": "安全预设",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "ae32e43183fcc077b9d914e2306b0ba6aea00182f339abb5e9104e0ceb9d1dc6",
+      "Source": "This computer",
+      "Translation": "本机",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "eeca3585e49d9a2618adc253ccedc8928adbd517afb7d604200134f4dd115402",
+      "Source": "Permission preset",
+      "Translation": "权限预设",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "04f4ae8d4e748a8a8b126d0aa1bb8168599c609eb77691f6d0a4071dfc06822e",
+      "Source": "Permission preset",
+      "Translation": "权限预设",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "41557b2fc0f3e5d15f312b0ee699a610bffac4d1ab68ff22df774cd77e5bd693",
+      "Source": "New conversation button",
+      "Translation": "新建对话按钮",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "e576ca5f489c8658223db8d186e6dab887df661bb135c0e652b2039dfa791857",
+      "Source": "CitC workspace type",
+      "Translation": "CitC 工作区类型",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "71579a28be168fd4995261ae133ef2c17226bb1e7bf079f0d221a68898f0a341",
+      "Source": "Signing out…",
+      "Translation": "正在退出登录…",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "9a0bcbe26bd8c02e4405b8accf1dab9d6e27cab02ff99a8275f86290361ff82f",
+      "Source": "Setup script",
+      "Translation": "设置脚本",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "ab586ed9137e944005abbf9b526563b54b342c1f9955c0088cede87837c4a5f5",
+      "Source": "Command setup script",
+      "Translation": "命令环境设置脚本",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "acaddfe3d3ff807dbfb78a938a8c9fd23c24dbc8dfc3cf9d5df727e05643c083",
+      "Source": "workspace",
+      "Translation": "工作区",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "b98e0e7c27ed75ca7dfd2ba086f63d6770bd40ba0bcb1e03b439c032166acf3d",
+      "Source": "project",
+      "Translation": "项目",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "f3070a4abac0b095904477ddc0ad81d26b55ea3e65be51421ce3511762c8a945",
+      "Source": "Automations",
+      "Translation": "自动化",
+      "Kind": "ui/command-palette",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "dfa32526c09c96b276b9f4c5d1b14ac9144875603f7d2a649daf3a324596be15",
+      "Source": "Select Sidebar Item 1",
+      "Translation": "选择侧栏第 1 项",
+      "Kind": "ui/command-palette",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "8363f5dd9f846c4029423abe318d1e518587b813b193915786ee4b2ca350c6c8",
+      "Source": "Select Sidebar Item 2",
+      "Translation": "选择侧栏第 2 项",
+      "Kind": "ui/command-palette",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "03bd213e29e724c2e29e5ef9f12d63dbff371b454a1fe77ca0da533d73ed4b2a",
+      "Source": "Select Sidebar Item 3",
+      "Translation": "选择侧栏第 3 项",
+      "Kind": "ui/command-palette",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "552f34a51287d53eaf6bbef2a5148f27b6cf06fd17d2bd2556f91f8024c35534",
+      "Source": "Select Sidebar Item 4",
+      "Translation": "选择侧栏第 4 项",
+      "Kind": "ui/command-palette",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "7b4e5f4ebe7958d52be040b0e1cd9bac2f5c3ba08d1554f14126b7a631dbde12",
+      "Source": "Select Sidebar Item 5",
+      "Translation": "选择侧栏第 5 项",
+      "Kind": "ui/command-palette",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "e452f549a9189457a79f22ceffb2f9a02d2c0e3f701173204eb5d235531c165a",
+      "Source": "Select Sidebar Item 6",
+      "Translation": "选择侧栏第 6 项",
+      "Kind": "ui/command-palette",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "2fa5848680d57f13629a3dbf4d7f831e1659a90764460f7ac31c931fa4b64d34",
+      "Source": "Select Sidebar Item 7",
+      "Translation": "选择侧栏第 7 项",
+      "Kind": "ui/command-palette",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "66d1d9e92c8500ed83f56f0ec0a22d250bbcdb958c4fc0adfc1d10ae59e95435",
+      "Source": "Select Sidebar Item 8",
+      "Translation": "选择侧栏第 8 项",
+      "Kind": "ui/command-palette",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "aeb447442df5b510abc526c5df84b6bb4736a8939e7d648573c9817f7268a687",
+      "Source": "Select Sidebar Item 9",
+      "Translation": "选择侧栏第 9 项",
+      "Kind": "ui/command-palette",
+      "Role": "shortcut-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "9bfc7b274129598eaa40ed843aa984f7a3fb47c1610829839d90baf9c6cc3cc5",
+      "Source": "Pinned",
+      "Translation": "已置顶",
+      "Kind": "ui/section-header",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "08bd760092f98699ea72570d6ec991c1dac2da1f118826f16b11c337570ec92e",
+      "Source": "Show ⟪AGC0⟫ More",
+      "Translation": "再显示 ⟪AGC0⟫ 项",
+      "Kind": "ui/sidebar-pagination",
+      "Role": "label",
+      "Shape": "template"
+    },
+    {
+      "Key": "f629915612dda7f576667b95f4e900751997aec824cb68620f50c344591a819b",
+      "Source": "Show Less",
+      "Translation": "收起",
+      "Kind": "ui/sidebar-pagination",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "aa90629c96b3fc66e8cbdf4d6856fb4c50f162048dc39553b4c4e3c0cf995eea",
+      "Source": "Pinned",
+      "Translation": "已置顶",
+      "Kind": "ui/section-header",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "e6712f5ebe2347e8cdac1f11c80a5125f39c0bee9660c1bf8f45c86885125a5a",
+      "Source": "Show ⟪AGC0⟫ More",
+      "Translation": "再显示 ⟪AGC0⟫ 项",
+      "Kind": "ui/sidebar-pagination",
+      "Role": "label",
+      "Shape": "template"
+    },
+    {
+      "Key": "d0346a084f88d7ddbf9b8a6e391c626df75b234d445c160d32b183e9eb76a458",
+      "Source": "Show Less",
+      "Translation": "收起",
+      "Kind": "ui/sidebar-pagination",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "f4353a227f74f589c5eb53b653f098d84179eb694ada48ac6775434c23ea7197",
+      "Source": "Image ⟪AGC0⟫",
+      "Translation": "图片 ⟪AGC0⟫",
+      "Kind": "ui/button",
+      "Role": "aria-label",
+      "Shape": "template"
+    },
+    {
+      "Key": "05fad423ebf53cb74f338294ca444093115dfe493edd71c962db3259d5aeb228",
+      "Source": "Line ⟪AGC0⟫ → ⟪AGC1⟫",
+      "Translation": "第 ⟪AGC0⟫ 行 → 第 ⟪AGC1⟫ 行",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "template"
+    },
+    {
+      "Key": "23136abf9d96e82c2638835a96e26e734b8e72eb261ee56193c802c54e120f81",
+      "Source": "Allowed ✓",
+      "Translation": "已允许 ✓",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "655e762bfdfd1a2c2ff40b1c30b967c970dddc57e4fd0df8b609f8dbad3aef08",
+      "Source": "Waiting…",
+      "Translation": "等待中…",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "9e86868570a4dd74c280ed01466b8b93ef131eb4532078e8b7552cf210ec37a7",
+      "Source": "In System Settings, turn on ",
+      "Translation": "在系统设置中启用",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "cf77f289d59bafc013ebc4813d02305398c96c17630593a6e136ffc861b73c5f",
+      "Source": ". If it isn't in the list, drag it in from the small window next to System Settings.",
+      "Translation": "。如果列表里没有此项，请从系统设置旁的小窗口中将其拖入列表。",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "9bd57fc27e89faa2f8357c932d63fd6cd877092094f68750bb9edcf694479b78",
+      "Source": "In System Settings, click ",
+      "Translation": "在系统设置中点击",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "1156628600f98b86d58947d8f81ad241a48c4b2b35221186de3eb509d04947af",
+      "Source": ", choose",
+      "Translation": "，选择",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "40c867afc1c8285c6cf1f26f64c030899908c9b49a0a9bb479c837c3c8341830",
+      "Source": ", then turn it on.",
+      "Translation": "，然后启用此项。",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "12dd83da9021c92f2a93675ab8b94791d56293044402b61868db7cc79d9f2eb2",
+      "Source": "Already on? Select ",
+      "Translation": "已经启用？请选择",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "90531b75f725a44604197e3a5fea89d14a48c13a96084f3bcc41d50fbeab5fa6",
+      "Source": ", click ",
+      "Translation": "，点击",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "469cdef917e065b0dc349057878b858a60815b0973b3bad4631b12ead98babb0",
+      "Source": ", then",
+      "Translation": "，然后",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "a74f1ef2af5ee7d9cf813f2eb4ffa5e10a8b3178b715f05da27826a053a2fe81",
+      "Source": "drag it back in from the small window.",
+      "Translation": "从小窗口将其拖回列表。",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "71a1c2b11bbb17ccdd76be5d6d998b075529936e4a681cd546a8a878bc6cd2d6",
+      "Source": "Relaunch ⟪AGC0⟫ to finish Screen Recording.",
+      "Translation": "重新启动 ⟪AGC0⟫ 以完成屏幕录制权限设置。",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "template"
+    },
+    {
+      "Key": "c33652f7aa91adc1de6a3bb621023520839a80fc5d78af21aa6d04f5ae36f5e2",
+      "Source": "Stop Subagent",
+      "Translation": "停止子智能体",
+      "Kind": "ui/component",
+      "Role": "tooltip",
+      "Shape": "string"
+    },
+    {
+      "Key": "d1f473c2f6df20958c55d8f25807935030cbe8f0e6d9c6f1a9e9ce1c0037eb6d",
+      "Source": "Weekdays",
+      "Translation": "工作日",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "fee7690be935fd8b47f5766fdff59de6471c3e451c5b20813d24e1881bc765f3",
+      "Source": "Telemetry is turned off for your account. ",
+      "Translation": "你的账号已关闭遥测。 ",
+      "Kind": "ui/p",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "8c3dd0896712210808a6e19863267d6f404675403bc58584aa302301c186f98a",
+      "Source": "Copy Link",
+      "Translation": "复制链接",
+      "Kind": "ui/menu",
+      "Role": "tooltip",
+      "Shape": "string"
+    },
+    {
+      "Key": "7528a5233cf5c846abe0585b6333589a6aff93420b7c767bb061500a3948eb54",
+      "Source": "Reply",
+      "Translation": "回复",
+      "Kind": "ui/menu",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "22b904385a60710cd43bd823bffefb9e0e209f40da1314666fd136006b95951b",
+      "Source": "Add a note or condition...",
+      "Translation": "添加备注或条件…",
+      "Kind": "ui/input",
+      "Role": "placeholder",
+      "Shape": "string"
+    },
+    {
+      "Key": "131e9773e26824172e19c7b1e1323602765208c36f8b9b4d8b584c4b59a3324a",
+      "Source": "Add note",
+      "Translation": "添加备注",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "6047d27181465bf185f2e36c888dfc476bca225086b699014d67a632f48825d6",
+      "Source": "In chat",
+      "Translation": "在对话中查看",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "bb7c1b2115b8e06f0d4165b1a0a5b7e029b61797f9e4ef73965aebe9dc15167b",
+      "Source": "Answered",
+      "Translation": "已回答",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "e7a42ec83b0569aaed1ffa831a01582e6ae4bbbf6cb796f5f7d5daf8598272de",
+      "Source": "Skipped",
+      "Translation": "已跳过",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "bed434a052c073d63749933eec32c89550fa8a8a21d30cdfbb1c723d2516fcd5",
+      "Source": "Replaced by newer request",
+      "Translation": "已被更新的请求替代",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "430d331d50a8bbed4dce9686f2917c4ce9b3d1b38aced0161fde142a6976d795",
+      "Source": "Expired · Action not taken",
+      "Translation": "已过期 · 未执行操作",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "0d47192175c417e0bad4ffa1e74af7c2c04f6606461c2c6fc66564521b7b5e08",
+      "Source": "Ask to retry",
+      "Translation": "要求重试",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "2caa1f222875b38cc8d0256bf1d8cd09d92d65275fe581ac2ef32907ab3894ca",
+      "Source": "Select one or more options",
+      "Translation": "请选择一项或多项",
+      "Kind": "ui/div",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "bb330eddcb04d4456febaf5c4d6573ed42e5adbeec670d7e427e51d6f26a09a8",
+      "Source": "Runtime permission",
+      "Translation": "运行时权限",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "79881a3a66b980c45f91bebfacafc531f6a06726c8c52cc4bfe114cb015901e3",
+      "Source": "Permission approval scope",
+      "Translation": "权限批准范围",
+      "Kind": "ui/div",
+      "Role": "aria-label",
+      "Shape": "string"
+    },
+    {
+      "Key": "fabb30ba6498e63ce0507aecba51b62793628fbcfa01bd33d31dcc8a609b2fd8",
+      "Source": "Tell the agent what to do instead...",
+      "Translation": "告诉智能体改做什么…",
+      "Kind": "ui/input",
+      "Role": "placeholder",
+      "Shape": "string"
+    },
+    {
+      "Key": "ab066499d316f1c535631b63da2d5bf6cb1fbe5df4403b2ab609bbfcb9928071",
+      "Source": "Deny with note",
+      "Translation": "拒绝并附备注",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "f7b98ab1112384fe5f7e565ae7d679ae5946f3754d2bd006f64cdac9253801ed",
+      "Source": "Open Subagent: ⟪AGC0⟫",
+      "Translation": "打开子智能体：⟪AGC0⟫",
+      "Kind": "ui/component",
+      "Role": "aria-label",
+      "Shape": "template"
+    },
+    {
+      "Key": "8cd8ca239fb54813b064e83a3a447ec75f3e94b5bd906ecdfe3c287be26da058",
+      "Source": "Open ⟪AGC0⟫",
+      "Translation": "打开 ⟪AGC0⟫",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "template"
+    },
+    {
+      "Key": "2338a07a50ded5f85e7a82577e71b3b512ba1dc406a8da1c9b40dcf809dad121",
+      "Source": "Allow for conversation",
+      "Translation": "在当前对话中允许",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "051990daf55a0f285b76dd4a67ba3e82a5588d4f4a67eea2a123f0fdb0e4fae9",
+      "Source": "Always allow",
+      "Translation": "始终允许",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "cb0071ddddefb47cc15e5b637ac39d5381ec485b5b83c0f857a60866222878e4",
+      "Source": "Allow in project",
+      "Translation": "在项目中允许",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "7beae3012539dfe934e64c3906e90cc62f8069704a8bfa843a3aa01f244d1b53",
+      "Source": "Allow in workspace",
+      "Translation": "在工作区中允许",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "bbd7edd45db5be8e1e1ae94ddd23d6ae5085909eb397d5bb1c07671a78f2cf6d",
+      "Source": "Allow once",
+      "Translation": "仅允许一次",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "9d71a77e25e88ccb9b5a87dade1937aa98742920f13881b5fb63df1af3edf5f8",
+      "Source": "UI Plugin (SidePanel)",
+      "Translation": "界面插件（侧面板）",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "347427bcf7152171da4fafad408ff21a048e7aa85cb73b3b2bce4e52840db7aa",
+      "Source": "This plugin is currently stopped. Events and stdout streams will appear here once started.",
+      "Translation": "此插件当前已停止。启动后，此处将显示事件和标准输出。",
+      "Kind": "ui/p",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "7d246fb4af09a2d5436b5dba4182e4eea676c72774071a3fe97a07579db1793e",
+      "Source": "Start Plugin",
+      "Translation": "启动插件",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "91d6cb704285d46bcf7237db3bceefaefd16ff76f3bf978cad1a31bef6e58070",
+      "Source": "UI plugins",
+      "Translation": "界面插件",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "3f516ee986fa7ac835dede361ec9a6510fcd97ec0accae0aef3372e3ef5c5deb",
+      "Source": "Ready",
+      "Translation": "就绪",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "616bfd1b63a269458c5ffb498795f4a19e253f055d22f0de47ecd1094b08b22f",
+      "Source": "No sign-in required. This app is ready to use.",
+      "Translation": "无需登录，此应用可直接使用。",
+      "Kind": "ui/component",
+      "Role": "message",
+      "Shape": "string"
+    },
+    {
+      "Key": "235f0d430dbdcf71deb9e30c3573b2e7b3b1aa20439f2c5feb4b8e4aed92edc6",
+      "Source": "UI Plugins",
+      "Translation": "界面插件",
+      "Kind": "ui/button",
+      "Role": "aria-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "0128f15ac1b083b34c7e113eeefed5de6d52e15a2191a219d0cede803ce57ae9",
+      "Source": "UI Plugins",
+      "Translation": "界面插件",
+      "Kind": "ui/button",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "1f2fb7367870f3fb3cbc78715d786f6b6f8472430dc3a38a9bd1f95668ce3713",
+      "Source": "Breadcrumb",
+      "Translation": "导航路径",
+      "Kind": "ui/default-prop",
+      "Role": "ariaLabel",
+      "Shape": "string"
+    },
+    {
+      "Key": "445b6a328298ec5e6d9da9c8a8b6166dba9942c3232d9a8688cdab3a09d6369a",
+      "Source": " This Conversation",
+      "Translation": "此对话",
+      "Kind": "ui/menu",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "58e24d05276cc879d400855bf1d450a55ac5593c2d5317b31ce233ec69a0f9ef",
+      "Source": "Unpin ⟪AGC0⟫",
+      "Translation": "取消置顶⟪AGC0⟫",
+      "Kind": "ui/menu",
+      "Role": "label",
+      "Shape": "template"
+    },
+    {
+      "Key": "fb2ec60d6fbb2c8288579a28d49f57faa4214390c04a23ba0fa7e25d110c6a24",
+      "Source": "Pin Entire ⟪AGC0⟫",
+      "Translation": "置顶整个⟪AGC0⟫",
+      "Kind": "ui/menu",
+      "Role": "label",
+      "Shape": "template"
+    },
+    {
+      "Key": "e8f4c5fb8c9aa69ed89d6e501dbc9b4bd841ec591263851871f1f8b93d1dd450",
+      "Source": "Unsent draft",
+      "Translation": "未发送的草稿",
+      "Kind": "ui/span",
+      "Role": "aria-label",
+      "Shape": "string"
+    },
+    {
+      "Key": "901f558d1fd71faae0e39326804bf662ecb0317f61e54dec790170aed1559e01",
+      "Source": "Unsent draft",
+      "Translation": "未发送的草稿",
+      "Kind": "ui/span",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "34b21ae1b0ef7c321e6a151ba3b646e0b199f064c90295b89553ced533baa8fe",
+      "Source": "Thought Process",
+      "Translation": "思考过程",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "73c7443248c600331f7db12365433182cf1e8dddde45b361168b9161e91f5052",
+      "Source": "Thought Process",
+      "Translation": "思考过程",
+      "Kind": "ui/component",
+      "Role": "aria-label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "79bf0cc16136f79671de5595c0bd008904b6201457833db50b381ff270182030",
+      "Source": "Messages now send immediately. Configure in",
+      "Translation": "消息现在会立即发送。更改此行为请前往",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "f3a00bc9947076fd38ab84efe7d29c40221f8ae424dac277cfe8b0ad6e8dbcc4",
+      "Source": "settings",
+      "Translation": "设置",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "3364a845e349096d31d5686d6cc22bc76162f478f0b6ee9666655c34a91fc44f",
+      "Source": "Instead of queueing, try asking the agent to do something after the current task.",
+      "Translation": "也可以请智能体在当前任务完成后再执行这项操作。",
+      "Kind": "ui/error-card",
+      "Role": "message",
+      "Shape": "string"
+    },
+    {
+      "Key": "7311c4f6839003a357b2ca54d0850858649e87da13a479f6da3598e413d58c26",
+      "Source": "Press Cmd+Enter to send, Enter for a new line.",
+      "Translation": "按 Cmd+Enter 发送，按 Enter 换行。",
+      "Kind": "ui/component",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "80da251746f51afe14da59d6f28c5ef1080c54a03609f720086a2d8d672e42f7",
+      "Source": "Press Ctrl+Enter to send, Enter for a new line.",
+      "Translation": "按 Ctrl+Enter 发送，按 Enter 换行。",
+      "Kind": "ui/component",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "8ae6a9136055df66705d02084e92ffa433503032237b7032f7199d7e65de67a5",
+      "Source": "Press Enter to send, Shift+Enter for a new line.",
+      "Translation": "按 Enter 发送，按 Shift+Enter 换行。",
+      "Kind": "ui/component",
+      "Role": "option-description",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "29a0ec0aa1723efc02194b4cd5807cdad3f7ada2ef02cec7a1605de5a9791fc8",
+      "Source": "Select model, current: ⟪AGC0⟫⟪AGC1⟫⟪AGC2⟫⟪AGC3⟫",
+      "Translation": "选择模型，当前模型：⟪AGC0⟫⟪AGC1⟫⟪AGC2⟫⟪AGC3⟫",
+      "Kind": "ui/button",
+      "Role": "aria-label",
+      "Shape": "template"
+    },
+    {
+      "Key": "288ea7189bae2ef71ada97d34816a534d57b65104f8943b5e2c0bcbbb0c7bc20",
+      "Source": "Thinking effort",
+      "Translation": "思考强度",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "aaf54253b5cb1197adcc481d4ee16665e6a5e0ff13320a9aab04b87a9c1617c6",
+      "Source": "Controls how much time and quota the model spends reasoning before responding. Higher effort improves accuracy on hard problems, at the cost of slower responses and higher quota use.",
+      "Translation": "控制模型在作答前用于推理的时间和额度。提高思考强度可让复杂问题的答案更准确，但会延长响应时间并消耗更多额度。",
+      "Kind": "ui/span",
+      "Role": "aria-label",
+      "Shape": "string"
+    },
+    {
+      "Key": "380c8002fa2576579d48d8d03acbebd8870cc09b1388731240fa065abbd4ab00",
+      "Source": "Controls how much time and quota the model spends reasoning before responding. Higher effort improves accuracy on hard problems, at the cost of slower responses and higher quota use.",
+      "Translation": "控制模型在作答前用于推理的时间和额度。提高思考强度可让复杂问题的答案更准确，但会延长响应时间并消耗更多额度。",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "f6a5aa5bcb64c4801bbbafd88f0da39a6232a7fc9722f21ca640fc683ee1ee40",
+      "Source": "Send Message ⌘⏎",
+      "Translation": "发送消息 ⌘⏎",
+      "Kind": "ui/div",
+      "Role": "children",
+      "Shape": "children"
+    },
+    {
+      "Key": "3158bd53bc5906ca447fb51831ad3102723e6d973c7fc346b5d5737561c7d1a1",
+      "Source": "Send Message Ctrl+Enter",
+      "Translation": "发送消息 Ctrl+Enter",
+      "Kind": "ui/div",
+      "Role": "children",
+      "Shape": "children"
+    },
+    {
+      "Key": "1ab19bc3ef7c8a39eb1247e811c4a0749ef833b3176215043be6c56d2023dddb",
+      "Source": "Queue Message ⌘⏎",
+      "Translation": "排队发送 ⌘⏎",
+      "Kind": "ui/div",
+      "Role": "children",
+      "Shape": "children"
+    },
+    {
+      "Key": "6081c7fd0f339a2c9efa9980ee18b370f4a18fd9a75088f7394d94456fce6c90",
+      "Source": "Queue Message Ctrl+Enter",
+      "Translation": "排队发送 Ctrl+Enter",
+      "Kind": "ui/div",
+      "Role": "children",
+      "Shape": "children"
+    },
+    {
+      "Key": "5937022873c659e98e415c550ad88d03d5dfb0b55dadaef81d34ec84bfcb7423",
+      "Source": "UI Plugins",
+      "Translation": "界面插件",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "e40156ac7a70fb944dc2f194ce05f66a9cea130d6730e64e98e82322e91b6ad9",
+      "Source": "Filter plugins",
+      "Translation": "筛选插件",
+      "Kind": "ui/component",
+      "Role": "aria-label",
+      "Shape": "string"
+    },
+    {
+      "Key": "d83fbab24335d0bb62c7eae0e0143633589e9e680729edee853019779b00d82d",
+      "Source": "Category",
+      "Translation": "类别",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "aafd033de5c681eed27440874a2aeab7fb020bb631659ddc680144c629e3b330",
+      "Source": "⟪AGC0⟫, showing ⟪AGC1⟫ of ⟪AGC2⟫",
+      "Translation": "⟪AGC0⟫，正显示 ⟪AGC1⟫ 项，共 ⟪AGC2⟫ 项",
+      "Kind": "ui/button",
+      "Role": "aria-label",
+      "Shape": "template"
+    },
+    {
+      "Key": "a88d479f088c9610d21b098dff09d8ac5a96f86487061711ee1814838afc4a65",
+      "Source": "Set up my environment",
+      "Translation": "配置我的环境",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "c22838fb9be902494b874f13f090133cf1a5452e1bcdade1ddb374530539c3dd",
+      "Source": "Plugins Options",
+      "Translation": "插件选项",
+      "Kind": "ui/component",
+      "Role": "aria-label",
+      "Shape": "string"
+    },
+    {
+      "Key": "7916655d33ef309835f56a8112d4867b545ed42700b38e444403e6537333a1a1",
+      "Source": "Hide",
+      "Translation": "隐藏",
+      "Kind": "ui/menu",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "c57025f8e93ca70ccae476bf89c424624c9ca18168c4449fd68ea17767f92676",
+      "Source": "More options for ⟪AGC0⟫",
+      "Translation": "⟪AGC0⟫ 的更多选项",
+      "Kind": "ui/component",
+      "Role": "aria-label",
+      "Shape": "template"
+    },
+    {
+      "Key": "cd876d13c178807cbaf2abb5d37e17c61e2b63b904ebd17430d1f2950bb3de78",
+      "Source": "Manual Order",
+      "Translation": "手动排序",
+      "Kind": "ui/menu",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "2fa1fe57b25a4be1be702c9d03be570be6255fe830020d73535b050abc153bbc",
+      "Source": "Manual Order",
+      "Translation": "手动排序",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "47b135ce97331d3ec17033b95e8798d23c559ee95673c679c85cec7df5262d41",
+      "Source": "Customize Sidebar",
+      "Translation": "自定义侧栏",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "7e1ee4f549ea3671b3773326bdfadbf4d473006650748279e666d8de64c9c64c",
+      "Source": "Group By",
+      "Translation": "分组依据",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "c99515e263eea6647f14b72931521f746dbe28ca0a5334d75f541eebbe185b5c",
+      "Source": "Group By",
+      "Translation": "分组依据",
+      "Kind": "ui/component",
+      "Role": "ariaLabel",
+      "Shape": "string"
+    },
+    {
+      "Key": "035e101c3cd582d057784e3b216ad3749fe30f2e12544c52b39b1e19ece8fd7c",
+      "Source": "Auto Pin",
+      "Translation": "自动置顶",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "a0890425a71e5fe9119d106bdee6b10ec84883fca48f6c540f41dbf6642ecdf4",
+      "Source": "Auto Pin",
+      "Translation": "自动置顶",
+      "Kind": "ui/component",
+      "Role": "ariaLabel",
+      "Shape": "string"
+    },
+    {
+      "Key": "8a62aa9abcd8b6b13cdb3f9fc3828540c81ff5b9d6dece9af2ee2c3f5eecf490",
+      "Source": "Archived Only",
+      "Translation": "仅显示已归档项",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "c74c812929cbe0562cd2cc1f1d33b70eea1bbf481170ee986d15a11eb734d187",
+      "Source": "Archived Only",
+      "Translation": "仅显示已归档项",
+      "Kind": "ui/component",
+      "Role": "ariaLabel",
+      "Shape": "string"
+    },
+    {
+      "Key": "b91cf3409297f56eb01d9ef2d5a242b33527710d8f7de547a825cd75faaae398",
+      "Source": "Idle Conversations",
+      "Translation": "空闲对话",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "48d68dce25c2ca48cdb99d78fc3d1e5d919cd8108330dd8cdad410ea3c2029ca",
+      "Source": "Idle Conversations",
+      "Translation": "空闲对话",
+      "Kind": "ui/component",
+      "Role": "ariaLabel",
+      "Shape": "string"
+    },
+    {
+      "Key": "592b222078a34b69b9645afa8d27a71d4e7739625eaf0842cfb82161bcf11537",
+      "Source": "Only applies when grouped by status",
+      "Translation": "仅在按状态分组时生效",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "86082db31172e131fb86354d18acb92910ca2753eaa621dfec8aad9fde4e8af6",
+      "Source": "Subtitles",
+      "Translation": "副标题",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "051c5d77ba36b2b2e7fd2aa36dbdd15a363a3ac7fcb5f29cd1492eaafa5b0bec",
+      "Source": "Worktree",
+      "Translation": "工作树",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "3b37f382fe89e91c9a8c65765a3cf7c63062c5c902173852a890e6a9a7f54add",
+      "Source": "Workspace + Worktree",
+      "Translation": "工作区 + 工作树",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "5c09cf0e82764f8c5f744dcd5a281eae659ba5af0a9864068435a2c8e0469a40",
+      "Source": "Project + Worktree",
+      "Translation": "项目 + 工作树",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "e73cc36edda68d9a9cb9f0e12699ad9c87ff0f082b6c59f38c7b72816bf62c6b",
+      "Source": "Decorations",
+      "Translation": "状态标记",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "fb5e36b6660f1495566f4e9055cf73391cbc9853001811d6d3353c170ba30eb6",
+      "Source": "Filters",
+      "Translation": "筛选条件",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "d9c9cc1ee4476325abe0ec90683e577d817a301cc5b3d46ced64fa747a4846f8",
+      "Source": "Show Automation Conversations",
+      "Translation": "显示自动化对话",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "e2010d86b4551f07095b7ffac8ad2628b01c1fe8e4a290cf7e04121325d0eeee",
+      "Source": "Show Automation Conversations",
+      "Translation": "显示自动化对话",
+      "Kind": "ui/component",
+      "Role": "ariaLabel",
+      "Shape": "string"
+    },
+    {
+      "Key": "7142b974e11ffd1ce4fe218ecbf8a327269dd250cd4973c8be15a060087262a4",
+      "Source": "Show Plugin Conversations",
+      "Translation": "显示插件对话",
+      "Kind": "ui/component",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "450d686e3e830282d068a41553788927820a88887f77d1420d1e7d09e1989a84",
+      "Source": "Show Plugin Conversations",
+      "Translation": "显示插件对话",
+      "Kind": "ui/component",
+      "Role": "ariaLabel",
+      "Shape": "string"
+    },
+    {
+      "Key": "48c26351a5f08cf1c34c776480342c2ad391a787cf8d331ac040bd9b9dfe7e82",
+      "Source": "Filter and Sort",
+      "Translation": "筛选和排序",
+      "Kind": "ui/component",
+      "Role": "aria-label",
+      "Shape": "string"
+    },
+    {
+      "Key": "7655392690d8615bd778a5b079d0db28082a972c9ffc806aea2d302b44b2f19c",
+      "Source": "Last Activity",
+      "Translation": "最后活动时间",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "fdd655a8b9a8cca2f25f0556c2544d10df7e6a6122366a6d0de533675a30b9ea",
+      "Source": "Last Activity",
+      "Translation": "最后活动时间",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "45ecfd25165687efc857f9bc30f62f0c92844dbd5b6da2c30a23e19a69bf2932",
+      "Source": "Any time",
+      "Translation": "不限时间",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "6948bb136175d251106b8794ab94d9388618521e6ae8c01c2091d31d9ff547d4",
+      "Source": "Any time",
+      "Translation": "不限时间",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "6e0a2b7e3b41eb7595cd15dd1b8daadc8d122e2bc2d6b8cb17c64f8b6197299d",
+      "Source": "7 days",
+      "Translation": "7 天",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "0e13801a057d3503ab632f628ec748e1825993799916ce4991d6550f6407d30e",
+      "Source": "14 days",
+      "Translation": "14 天",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "e496c2c1bdc4392a78c1f4cbe5e922afa7d601b46152e2dc546e6ca89f0bfd94",
+      "Source": "21 days",
+      "Translation": "21 天",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "c756e7023a473ab7a00b64b134df288e2e482c4a9185da0ee349994fb1c8ed08",
+      "Source": "Sort By",
+      "Translation": "排序依据",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "5609b92e6397dbb3c916d6f34d4752cb403e99b1db8598206e00509e915a86a8",
+      "Source": "Sort By",
+      "Translation": "排序依据",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "cb042fec770761ce2f783de7a96ae1e87384e1c4172274bbf3e53fd326339549",
+      "Source": "Manual Order",
+      "Translation": "手动排序",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "lookup"
+    },
+    {
+      "Key": "d99885ce369763eacfee0ec8f3de86c2dcebba29b8629222438aa3ebe9f3b3d7",
+      "Source": "Filter and Sort",
+      "Translation": "筛选和排序",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "ddeb16c4d813aed4e6fc5eac2318e8d8db2cb7f322e825cbffcb0dbf962ab09f",
+      "Source": "Mark All as Read",
+      "Translation": "全部标为已读",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "70fbc7569db94114b7144b01551ce3199834f5eeb4798b563f05071b700140bd",
+      "Source": "Needs Input",
+      "Translation": "需要输入",
+      "Kind": "ui/sidebar-group",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "9b74dac55e3dd24fe55d05b391caa243a0f63ca876a3c674ee759c13e509ffb1",
+      "Source": "Running",
+      "Translation": "运行中",
+      "Kind": "ui/sidebar-group",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "4e11465f5c88a3da6142adf17565c6678c5148881ba99fa1e6337763fa038c06",
+      "Source": "Needs Input",
+      "Translation": "需要输入",
+      "Kind": "ui/sidebar-group",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "486d5a841af2baa89fc5df2cc6eae500e1734c536f156c65ff690fe7af1252a6",
+      "Source": "Running",
+      "Translation": "运行中",
+      "Kind": "ui/sidebar-group",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "fabf2126a5b17c1c41d13ae955262495c40047154380b5ba40c03f04f872d35b",
+      "Source": "Unread",
+      "Translation": "未读",
+      "Kind": "ui/sidebar-group",
+      "Role": "label",
+      "Shape": "string"
+    },
+    {
+      "Key": "c5f8acfb3fd841345a3ee0b27697c490302690d6f161f49555e074a36bc2fcbc",
+      "Source": "Customize Sidebar",
+      "Translation": "自定义侧栏",
+      "Kind": "ui/component",
+      "Role": "aria-label",
+      "Shape": "string"
+    },
+    {
+      "Key": "f99021889ca7298c6f74198628af93cc563cf526b8c8a5899617751298caac7b",
+      "Source": "Customize Sidebar",
+      "Translation": "自定义侧栏",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "3c58a4add87e4cbd77201dbe69cd22e10f33ecd0494262d6351d3e68bb6b083d",
+      "Source": "Plugins",
+      "Translation": "插件",
+      "Kind": "ui/component",
+      "Role": "text",
+      "Shape": "string"
+    },
+    {
+      "Key": "db3c923cd5c064c1242882a424bccc65afd1296aa38bb36463474c00b2fe6a6e",
+      "Source": "Plugins",
+      "Translation": "插件",
+      "Kind": "ui/component",
+      "Role": "tooltipText",
+      "Shape": "string"
+    },
+    {
+      "Key": "dffd2546214db504c7fbaabd8846d198fa4feb3454f68bbd2d990e464aff8f6a",
+      "Source": "Plugins",
+      "Translation": "插件",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "dcafbd965f338140f798fa987cb164b4c5bd23fef29c648ba6932c650e764cda",
+      "Source": "Failed to create automation.",
+      "Translation": "创建自动化失败。",
+      "Kind": "ui/toast",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "d20d108a708bdef77e2f33e89031c0ec308d751fe6aeb23cd8c4aad01de79871",
+      "Source": "An ",
+      "Translation": "该",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "7d2e5d602a2c64f6f27792d03a0083d3b4fbe50fee84e3b80fa369747c1c7cef",
+      "Source": "automation",
+      "Translation": "自动化",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "bcab278233ae530996a3ce49d7fd7e1aa62cc3c16156727e26b01bb5f6d90775",
+      "Source": "New automation",
+      "Translation": "新建自动化",
+      "Kind": "ui/component",
+      "Role": "title",
+      "Shape": "string"
+    },
+    {
+      "Key": "f66a0a17ca5756b1b867539c119ad849dfae198d5115b3622a01eaa6ccf1c1c7",
+      "Source": "An ",
+      "Translation": "该",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "3691f43b8bf3d24036e65375cca14fea907df0a76e42f7e9616f02820b8a2b16",
+      "Source": "automation",
+      "Translation": "自动化",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "f0e2e43259269239a1eea24963d26a31db34b24e6ffcdd7fede431bfeeefaf4a",
+      "Source": "Create automation",
+      "Translation": "创建自动化",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "08cfd0c6d1bcb970c67b8a6975221a70d3d5cd3d256d96882eaebdf1440e76ca",
+      "Source": "Next",
+      "Translation": "下一步",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "34b872e70be892b313df23d39ccc89e1a169e598ca12eec45803a142818bb194",
+      "Source": "Screen locked: agents can't use this Mac until you unlock it",
+      "Translation": "屏幕已锁定。解锁此 Mac 后，智能体才能继续使用它。",
+      "Kind": "ui/span",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "74a2ceb83684592c191ea6dce929abf8b117c8aa43894c830c8ff1d90280a953",
+      "Source": "click ",
+      "Translation": "点击",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "cbd3bf4993ec2477cc7ee27e51e22594b0f5db58614794b738034447aaa55aeb",
+      "Source": " and add it again.",
+      "Translation": "，重新添加此项。",
+      "Kind": "ui/component",
+      "Role": "children",
+      "Shape": "string"
+    },
+    {
+      "Key": "2d2dc0f4e28bee42890e6c21bad5d0ed26b01734d389275d79b718d7f97022b1",
+      "Source": "Open Subagent: ⟪AGC0⟫ (⟪AGC1⟫)",
+      "Translation": "打开子智能体：⟪AGC0⟫（⟪AGC1⟫）",
+      "Kind": "ui/subagent-tooltip",
+      "Role": "aria-label",
+      "Shape": "template"
+    },
+    {
+      "Key": "85bab9f39bed046b25dce2dcd38c66b3bbb25023c3cef751b7210e243ec8caa4",
+      "Source": "Open Subagent: ⟪AGC0⟫",
+      "Translation": "打开子智能体：⟪AGC0⟫",
+      "Kind": "ui/subagent-tooltip",
+      "Role": "aria-label",
+      "Shape": "template"
+    },
+    {
+      "Key": "b5e20e2c255f05532787d0c571e1d5f2ce6750ca27db09894483cba2bda4fe15",
+      "Source": "MCP App",
+      "Translation": "MCP 应用",
+      "Kind": "ui/mcp-app-tab",
+      "Role": "aria-label",
+      "Shape": "string"
+    },
+    {
+      "Key": "0d3649f5fc17e021aa62a86899bfa4ef219852614668be887f8636a0ea0f64b0",
+      "Source": "MCP App",
+      "Translation": "MCP 应用",
+      "Kind": "ui/mcp-app-tab",
+      "Role": "title",
+      "Shape": "string"
     }
   ],
   "RetainedSources": [
@@ -71292,6 +73156,7 @@
     "MCP",
     "Neno",
     "Olin",
+    "Orchestrator",
     "Orus",
     "PID ",
     "PII",

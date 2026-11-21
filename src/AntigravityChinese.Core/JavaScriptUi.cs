@@ -1138,6 +1138,13 @@ public static partial class JavaScriptUi
                     }
                 } pullRequestTitle)
                 Group(pullRequestTitle, "ui/github-pr-card", [(pullRequestTitle, "title")]);
+            if (!desktop && node is ConditionalExpression
+                {
+                    Consequent: TemplateLiteral { Quasis: [var agentPrefix, var agentSeparator, var agentSuffix] },
+                    Alternate: TemplateLiteral { Quasis: [var summaryPrefix, var summarySuffix] }
+                } subagentHint && agentPrefix.Value.Cooked == "Open Subagent: " && agentSeparator.Value.Cooked == " (" &&
+                agentSuffix.Value.Cooked == ")" && summaryPrefix.Value.Cooked == "Open Subagent: " && summarySuffix.Value.Cooked == "")
+                Group(subagentHint, "ui/subagent-tooltip", [(subagentHint, "aria-label")]);
             if (!desktop && node is SwitchStatement editStatus &&
                 editStatus.Cases.Select(c => (c.Test as StringLiteral)?.Value).SequenceEqual(["command", "sed", "createFile", "deleteFile"]))
                 Group(editStatus, "ui/setup-routine-status", Walk(editStatus).Select(p => p.Node).OfType<StringLiteral>()
@@ -1198,6 +1205,13 @@ public static partial class JavaScriptUi
             {
                 var properties = configuration.Properties.OfType<ObjectProperty>().ToArray();
                 var keys = properties.Select(PropertyName).ToHashSet(StringComparer.Ordinal);
+                if (keys.IsSupersetOf(["hasSidebar", "getTabTitle", "getTabIcon"]) &&
+                    PropertyValue(configuration, "accessibilityLabel") is StringLiteral { Value: "MCP App" } tabLabel &&
+                    PropertyValue(configuration, "getTabTitle") is ArrowFunctionExpression
+                    {
+                        Body: ConditionalExpression { Consequent: StringLiteral { Value: "MCP App" } fallbackTitle }
+                    })
+                    Group(configuration, "ui/mcp-app-tab", [(tabLabel, "aria-label"), (fallbackTitle, "title")]);
                 // 通用选项组件先生成 value/label 记录；只转换已确认显示解析器产生的标签和提示。
                 if (keys.Contains("value") && properties.FirstOrDefault(p => PropertyName(p) == "label")?.Value is Expression optionText &&
                     OptionRole(optionText, function, []) is not null)
@@ -1631,7 +1645,7 @@ public static partial class JavaScriptUi
 
     private static bool IsSafeSingleWord(string word) => word is
         "settings" or "cancel" or "close" or "save" or "apply" or "remove" or "open" or "copy" or "view" or
-        "edit" or "search" or "enabled" or "disabled" or "running" or "stopped" or "yes" or "no" or "name" or "status" or
+        "edit" or "search" or "click" or "enabled" or "disabled" or "running" or "stopped" or "yes" or "no" or "name" or "status" or
         "size" or "created" or "actions" or "permissions" or "delete" or "start" or "stop" or "run" or "and" or "or" or
         "project" or "projects" or "workspace" or "workspaces" or "resource" or "resources" or "folder" or "folders" or "later." or
         "file" or "files" or "change" or "changes" or "line" or "lines" or "comment" or "comments" or
