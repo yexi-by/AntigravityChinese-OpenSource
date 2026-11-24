@@ -20,6 +20,7 @@ var checks = new (string Name, Action Run)[]
     ("2.33.0 的 PR 概览、查找命令和 PDF 文本选择可正确汉化", Check2330Display),
     ("2.33.0 漏翻补齐与双重翻译冲突修复", Check2330CoverageAndFixes),
     ("2.34.0 的 MCP 应用标签和子智能体提示保留动态标题", Check2340Display),
+    ("2.35.0 的收件箱与工具提示只修改显示内容", Check2350Display),
     ("新版命令描述、局部配额与复数后缀等 2.32.1 回归修复", Check2321Regressions),
     ("未知版本安装、重复汉化和恢复保持资源完整", CheckInstall),
     ("写入失败回滚，更新后拒绝旧备份覆盖", CheckRecovery),
@@ -195,6 +196,67 @@ static void Check2330CoverageAndFixes()
         v.GetProperty("eyebrow").GetString() == "精选" && v.GetProperty("eyebrowOther").GetString() == "Custom Shelf", "按钮/选项卡/侧栏空状态/项目菜单/精选眉标未正确汉化。");
     Assert(v.GetProperty("quota5h").GetString() == "5 小时额度已使用部分，将在 3 小时 43 分钟后完全重置。" &&
         v.GetProperty("planUltra").GetString() == "你已订阅最高级别的 Google AI 套餐。", "5 小时配额或 Ultra 套餐说明未汉化。");
+}
+static void Check2350Display()
+{
+    const string code = """
+    function sidebar(hide){
+      return [{id:'inbox-main',label:'Inbox',dataTitle:'Inbox',...(hide?{}:{emptyLabel:'All caught up'}),items:[]},
+        {id:'inbox-working',label:'Working',dataTitle:'Working',items:[]},
+        {id:'inbox-resolved',label:'Resolved',dataTitle:'Resolved',items:[]}];
+    }
+    function toolbar(rtl){return rtl?'Switch to default text direction':'Switch to RTL text direction';}
+    function locked(running){return [running?'Model cannot be changed while the agent is running':void 0,
+      running?'Permissions cannot be changed while the agent is running':void 0];}
+    function waiting({taskTitles,subagents}){
+      const kinds=[];
+      if(subagents)kinds.push(subagents===1?'1 subagent':`${subagents} subagents`);
+      if(taskTitles.length)kinds.push(taskTitles.length===1?'1 background task':`${taskTitles.length} background tasks`);
+      return kinds.length?kinds.join(' and ')+': '+taskTitles.join(', '):'background work';
+    }
+    const ui={createElement:(tag,props)=>props};
+    function languageControl(name,action){
+      return ui.createElement('button',{'aria-label':action==='remove'?`Remove ${name}`:`Move ${name} ${action}`,onClick:()=>action});
+    }
+    const language=languageControl('中文','earlier');
+    console.log(JSON.stringify({shown:sidebar(false),hidden:sidebar(true),directions:[toolbar(false),toolbar(true)],
+      running:locked(true),idle:locked(false),summary:waiting({taskTitles:['1 background task'],subagents:2}),
+      languageLabel:language['aria-label'],action:language.onClick()}));
+    """;
+    var translations = new Dictionary<string, string>
+    {
+        ["Inbox"] = "收件箱", ["Working"] = "运行中", ["Resolved"] = "已处理", ["All caught up"] = "没有待处理的对话",
+        ["Switch to RTL text direction"] = "切换为从右到左的阅读方向",
+        ["Switch to default text direction"] = "恢复默认阅读方向",
+        ["Model cannot be changed while the agent is running"] = "智能体运行时无法切换模型",
+        ["Permissions cannot be changed while the agent is running"] = "智能体运行时无法更改权限",
+        ["1 subagent"] = "1 个子智能体", ["⟪AGC0⟫ subagents"] = "⟪AGC0⟫ 个子智能体",
+        ["1 background task"] = "1 项后台任务", ["⟪AGC0⟫ background tasks"] = "⟪AGC0⟫ 项后台任务",
+        ["background work"] = "后台工作", [" and "] = "和",
+        ["earlier"] = "向前移动", ["later"] = "向后移动", ["Remove ⟪AGC0⟫"] = "移除 ⟪AGC0⟫",
+        ["Move ⟪AGC0⟫ ⟪AGC1⟫"] = "调整 ⟪AGC0⟫：⟪AGC1⟫"
+    };
+    var texts = JavaScriptUi.Extract(code, "web/main.js").SelectMany(g => g.Texts).ToList();
+    var map = texts.DistinctBy(t => t.Key).ToDictionary(t => t.Key, t => translations[t.Source]);
+    using var result = JsonDocument.Parse(Node(JavaScriptUi.Apply(code, texts, map)));
+    var value = result.RootElement;
+    var groups = value.GetProperty("shown");
+    Assert(groups[0].GetProperty("label").GetString() == "收件箱" &&
+        groups[0].GetProperty("emptyLabel").GetString() == "没有待处理的对话" &&
+        groups[1].GetProperty("label").GetString() == "运行中" &&
+        groups[2].GetProperty("label").GetString() == "已处理" &&
+        groups[2].GetProperty("id").GetString() == "inbox-resolved" &&
+        groups[2].GetProperty("dataTitle").GetString() == "Resolved" &&
+        !value.GetProperty("hidden")[0].TryGetProperty("emptyLabel", out _), "收件箱分组漏译，或改动了分组标识及显示条件。");
+    Assert(value.GetProperty("directions")[0].GetString() == "切换为从右到左的阅读方向" &&
+        value.GetProperty("directions")[1].GetString() == "恢复默认阅读方向" &&
+        value.GetProperty("running")[0].GetString() == "智能体运行时无法切换模型" &&
+        value.GetProperty("running")[1].GetString() == "智能体运行时无法更改权限" &&
+        value.GetProperty("idle").EnumerateArray().All(item => item.ValueKind == JsonValueKind.Null), "切换或锁定提示的显示行为不正确。");
+    Assert(value.GetProperty("summary").GetString() == "2 个子智能体和1 项后台任务: 1 background task",
+        "排队消息等待原因漏译，或改动了任务标题。");
+    Assert(value.GetProperty("languageLabel").GetString() == "调整 中文：向前移动" &&
+        value.GetProperty("action").GetString() == "earlier", "听写语言排序提示漏译，或改动了排序操作。");
 }
 static void Check2340Display()
 {

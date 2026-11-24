@@ -103396,6 +103396,4178 @@
           "Shape": "string"
         }
       ]
+    },
+    {
+      "Id": "界面-04303",
+      "Key": "4e6a8ea66a5670e2a09277a5b6aa84f39fb118a78aa8e970d7a6b011b7e8ceb7",
+      "Kind": "ui/display-local",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "e34a14267fca7b02521863a52f6f4362cd046f3051cdf1c1cad8357bc99b95a0",
+          "Source": "Waiting on ⟪AGC0⟫",
+          "Role": "children",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04304",
+      "Key": "f1116a103da02b754c388a91665263411812a3e9834da59a0eef5a95b2100e7c",
+      "Kind": "ui/display-local",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "5f307a0e499fd50e9590360518fe44b3d53410b7a80e7ee5a021da801591923d",
+          "Source": "A high-risk mode that disables all safety barriers. The agent operates with full system access, auto-executes all terminal commands, and reads or writes to all local files without review prompts.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "e1086f3a93849dbddb6768ee6a0b835c94de19375b6cf421cdcce00ebb85f53b",
+          "Source": "All terminal commands require review. The agent can read or write to any file in the machine.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-3",
+          "Key": "d46c55619b0c817ea02518b9674257b34a21c0f429dd95db6a21c2c921031973",
+          "Source": "Allow full browser script execution without prompting.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-4",
+          "Key": "8ac8e3feebc0b8276af75e78ecedfa1fdd73f49c07ebff6ab35ae76a52edfe6f",
+          "Source": "Ask before sensitive operations.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-5",
+          "Key": "36d311fce1f49d09ff21383f4d9f701a21adbf1738df6f61a60b6d6ebfa0744c",
+          "Source": "Automatically decide if commands run.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-6",
+          "Key": "98eaa4c2a4eb64fd0301976f657b163e82356ce5a4f4acf63d44fc1c5324d311",
+          "Source": "Block all browser JavaScript execution.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-7",
+          "Key": "389a8e7095a007de8566c7f81c0b73aeb2eb123f446977871093b9221b4eeee2",
+          "Source": "Create a new workspace from your first message.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-8",
+          "Key": "6508ffc6743eb5cdca7481ac3f9cea3d47697355379350ea3ceca3cb7f5d3c88",
+          "Source": "Dark",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-9",
+          "Key": "649a9f1928804398d0a81350f5d108b26c8e112dce1eb12d8410164f528c3585",
+          "Source": "Disables all safety barriers for maximal iteration velocity.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-10",
+          "Key": "3cd4478878aa817e690f328461105e19c110ff344394f9af272cb9045a65fab0",
+          "Source": "Every command requires approval.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-11",
+          "Key": "1f2c600b64119b0b711cbb826651eeda50b2468856607421ce36807b736056cf",
+          "Source": "Inherits your Global Permissions when working in these conversations.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-12",
+          "Key": "b88328677139197ffe4ea5be6a3d93131957e77a40863fcc2e27882bfeae2000",
+          "Source": "Inherits your Global Permissions when working in this project.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-13",
+          "Key": "43ccc21fb166e70937356a4d3ea2a2b4fec3e468f2290687131edd81d90f727f",
+          "Source": "Interrupt the agent and send immediately.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-14",
+          "Key": "dc8f6cfc8bedb93fa8e47820606e1d5c77889b52cef6bc8de04d54ca2d46c687",
+          "Source": "Light",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-15",
+          "Key": "e64273c4d066cf22d6cd5d0a969ff90a92d31352cba93e7f92d6c3ef666614cf",
+          "Source": "Manually customize individual settings.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-16",
+          "Key": "f50eff6314efbc1a40d0df617c7a964aac3e6068c204e8e3f77b4e90b1b431bb",
+          "Source": "Press Cmd+Enter to send, Enter for a new line.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-17",
+          "Key": "67e3072a0d0c9d1e520494a7f697bcb5afa66c133e4440fd807c2dddb532ad4a",
+          "Source": "Press Ctrl+Enter to send, Enter for a new line.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-18",
+          "Key": "ca0559d8c8c6948f0ce8ebbdecaaac29f48b807c0814087024efe8dd10fa2037",
+          "Source": "Press Enter to send, Shift+Enter for a new line.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-19",
+          "Key": "259a441167d047f75923f166d0dc21bc3f5537273cf827d3de3a672a67cf6aed",
+          "Source": "Prompt for approval before running browser scripts.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-20",
+          "Key": "baf8e510d0c8c67a9c39b33e0d6b0496942cde16dfd5e8f70a7a355e0f876f53",
+          "Source": "Queue until after the current turn.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-21",
+          "Key": "12579aaea1ef8054783e2d890fad1c1f7b0c3872035e2fd749ea42b984200c39",
+          "Source": "Requires manual review for all terminal commands and file accesses outside of the working folders.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-22",
+          "Key": "b734e8dc6dd809cc27f5cefd9e3a1c935156a9c37fdc49634f3882f0f450dc74",
+          "Source": "Reuse your last workspace.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-23",
+          "Key": "9cfbb5a33ea314e5c2e09c890f41d716192dbf5528a5bf61726659d10598beb3",
+          "Source": "Run all commands without restrictions.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-24",
+          "Key": "7ab39473cc27e5245a4d4fd7dd4b6500c99783731ac23d19beb278e7cc382dae",
+          "Source": "Start without a workspace, for general questions.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-25",
+          "Key": "9b6c990bf4bac03d0429034be1ab436ab642f6f88f3d0b7e38175b107d56efed",
+          "Source": "System",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-26",
+          "Key": "14c8f2eb6936b80eaf76592a10cd6663d2a5d0a2a27ceb548cf2722bc7d490f2",
+          "Source": "Terminal command automatically proceeds if the command runs inside the sandbox. Otherwise, it requests review.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-27",
+          "Key": "c5293c722453334877d4b12dfeccf067850172c9f34e0033d79713eb172c2380",
+          "Source": "Terminal commands automatically proceed inside the sandbox. A command that needs to leave the sandbox proceeds only if an agent judges it reversible, and otherwise requests review.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-28",
+          "Key": "a260e9c9860e6d61a95e0d4fefecefea1db8086ffd215fda7d8b11407527865e",
+          "Source": "The agent always asks for confirmation before executing terminal commands (except those in the Allow list).",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-29",
+          "Key": "3f400d25a4c638585b96998db4db6f470a02ab259929161b56f0ddb103d7f6ab",
+          "Source": "The agent never asks for confirmation before executing terminal commands (except those in the Deny list). This provides the agent with the maximum ability to operate over long periods without intervention, but also has the highest risk of the agent executing an unsafe terminal command.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-30",
+          "Key": "c9a09eff6caab76f5bd85030c5ec90cb5022f3f7342803ed3966d370da576c80",
+          "Source": "Useful for tasks that require file access across your full machine. The agent has full read and write access to all local files, but all proposed terminal commands require manual review and approval before running.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-31",
+          "Key": "25864c8e9fcfbe83f2bdff3cc9fd34c19a1370033251682f893125f9e6c40d9c",
+          "Source": "Useful for typical development with an emphasis on security. It prioritizes safety over speed by requiring manual approval for all terminal commands and files outside the project directory.",
+          "Role": "option-description",
+          "Shape": "lookup"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04305",
+      "Key": "a8eadc81cd069fa0b0753bde1987deef86ee27515ff8a8a70478eb6cf3579e35",
+      "Kind": "ui/display-local",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "0775ef09a7f43d4dc997b923ace6c25d35229e680d19128af6accab9f92e321f",
+          "Source": "Allow",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "342ea3ad6ad961662fa5ae341f38d05995fd94ae8030d851adc6a347678523b2",
+          "Source": "Always Ask",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-3",
+          "Key": "5168ef3fd37a3646c6fb5ae20d106733f421cf46f6afb0d5a7ae5e89bf786ce8",
+          "Source": "Always Proceed",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-4",
+          "Key": "91bb0d45f6999e6b900db3cdfbe07417f8eede9f3a93a0291c6e4b78f1554f86",
+          "Source": "Ask",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-5",
+          "Key": "f542615a4513844f9d0738e488c8f337dcc2252c6fd61df3db0fb01858f5a698",
+          "Source": "Auto",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-6",
+          "Key": "00512bfc83b2b9bcecaa808d7f3d69d7315293970aa35c10b5a9ba3e9ccf8c51",
+          "Source": "Bottom Panel",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-7",
+          "Key": "a30bdc055b01cc4fc9d2073406891369ffcd247f89f89d7bf4fadf63a4d442d9",
+          "Source": "Built-in Browser",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-8",
+          "Key": "c5e2b43232dfa9ce64ce72e3d4e23e5caced248572205687f77837c80d868d29",
+          "Source": "Cmd+Enter",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-9",
+          "Key": "ef48e91020baea710d81304b9a384782219033308298fb59cff7a2239a77bbcf",
+          "Source": "Cog (GoB)",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-10",
+          "Key": "eb7b96bca20f47612df731c40f766ffb25de229039207fa572b61b92c5d62eb9",
+          "Source": "Ctrl+Enter",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-11",
+          "Key": "4aad3dc8c44c7a724950deffa24ec8b1da9a2aca2d1fd65939eecf653e1f57e3",
+          "Source": "Custom",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-12",
+          "Key": "c5bddc30b8c8ebc3ab019435044b818942a6eb863ca011de54649e2f5bdf4123",
+          "Source": "Default",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-13",
+          "Key": "7c9e502eb03a061fec624238253bc314d91e00f7f019ee415fffe974bf467459",
+          "Source": "Deny",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-14",
+          "Key": "eac739ff02864d41273b0f004474ac2153b338260ca3068b9e6efd2bf2ea1568",
+          "Source": "Disabled",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-15",
+          "Key": "453594a5098158fd6e29bbc5ec719fe8d81c8fc6a8d11d476bd083d77d646a4e",
+          "Source": "Enabled",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-16",
+          "Key": "760eb438223ee42ab39e5106545d2ac83087aa81c0d3a080a2dd2deaab3dde96",
+          "Source": "Enter",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-17",
+          "Key": "9d05ef45e06a1a8e76e04c58c9c1e7405ddbeb1596d354275a19dabc86da582b",
+          "Source": "External Browser",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-18",
+          "Key": "edab527346cbbb5ad9dc7b2392440d336e05688536d8a4372288e1019623dfbc",
+          "Source": "Fig",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-19",
+          "Key": "99e7ed84a2aeb69ecaeb14c982508020da482d3553b80293bca4c219e3e66549",
+          "Source": "Fill",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-20",
+          "Key": "dff5cd8a4a7ae93526bf4034947be6c809bc6b0f337fb64dc9961211b99ab225",
+          "Source": "Full machine",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-21",
+          "Key": "41859e59692aa0c00e5cc9cb8c48e60b97ac65a7264e9a96ebc69ebd4f305feb",
+          "Source": "Google Sans",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-22",
+          "Key": "6f661a15f26df083eee0dd055b529a1fbc8e1842412b9ba3d3417ca22ce1d947",
+          "Source": "Inherit Global",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-23",
+          "Key": "c0bc43a699d042aabba836b9bceb5ebe1706587f940892da46b36bae67ba9aa7",
+          "Source": "Inter",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-24",
+          "Key": "8f6e6375c40e295f17b42863ac209691eb81003833f944b909646e26bdb8ce94",
+          "Source": "JJ",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-25",
+          "Key": "8ca490aaa6b537adf1bf198c9ec3692d937bc1ed8993f58188313372cddcd7a3",
+          "Source": "Last Workspace",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-26",
+          "Key": "2622ed53a82d03f1fe11af0beeb5a0b47a50ac0a7ad14316c090e32162228fb1",
+          "Source": "Machine",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-27",
+          "Key": "d63c28766cae2f5f16152411d8e90a93b1157783049010f7347f61b4cd43636a",
+          "Source": "Narrow",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-28",
+          "Key": "701904dd72a959210a03825d5b233bc1a7c6796475b61079f70406990dbbabdb",
+          "Source": "New Tab",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-29",
+          "Key": "81b0e2841f9d2bc0d5179f84e0c466df56daf219bcbdca47da7a0df283fd2a6d",
+          "Source": "New Workspace",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-30",
+          "Key": "72ecd012e6ca5f2a4993a167dbe759d0b77f4276576fd8bd86ad7d986f1d868c",
+          "Source": "No Project",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-31",
+          "Key": "48d854a11aff3bca18b829a0149fb7a0bab272c28b95be95242bb6eaf941753a",
+          "Source": "Piper",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-32",
+          "Key": "5dbd550ee34db9efad361b941b2e9804cb5df151df80b8ff55413330ece3563b",
+          "Source": "Piper (g4)",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-33",
+          "Key": "4332cce975706d8b45d6ab78c135835bf33031377558720b84c6e0b712618451",
+          "Source": "Proceed in Sandbox",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-34",
+          "Key": "4653f4374f7975ca68750c519c576ce8e5c977185be6bb1018452e82eb3ea7f6",
+          "Source": "Queue",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-35",
+          "Key": "95cef0b0ac3eadd7f5ff122da7bd5116120e1ab0f1d024f87afe04104028ee30",
+          "Source": "Request Review",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-36",
+          "Key": "3ec1f619e302d35b86daa0f3c1d4403fca4bf90c58be5f34fb04a4e0b45ccca0",
+          "Source": "Require Review",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-37",
+          "Key": "a1af57e4785499d6b50d70c31cf398d7c17713d372f7d730668b873525ed2a05",
+          "Source": "Send Immediately",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-38",
+          "Key": "d0d740627e28568a62f0f0636e1600fe5fe1ad4d8a1275b4cd2a939cedc372f7",
+          "Source": "Side Panel",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-39",
+          "Key": "8a60fe9c50cf110da121cc8914b7563503699b5cfd10571fe227a502ee4c8acd",
+          "Source": "Strong",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-40",
+          "Key": "cebb4fb108bae26f1875ef7f582e09bc486a3aae0886833c601a81d4d262111b",
+          "Source": "System UI",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-41",
+          "Key": "eb370e72d0f856ca72ba7f38e11f99162adbf7fc6651a4eaa2ea7bae2068d0e2",
+          "Source": "Turbo",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-42",
+          "Key": "3f1a8870263f817a19a48d1039bea97f7693db3bb632a9040af05aa3b39834e2",
+          "Source": "Turbo mode",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-43",
+          "Key": "054ad6158e8961c8757311c5695f499451c3cc10c20d754b233e45833e4b06ab",
+          "Source": "Verbose",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-44",
+          "Key": "8720acaf7e1204300697ecca3ec80ff9bfc40bf1a1f5468ad502503beb71c2d6",
+          "Source": "Wide",
+          "Role": "option-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-45",
+          "Key": "eaa4e4152491ccf624ba7eb2f6b1d1be1f3a085cff1f95e9ebda16d17a1b272d",
+          "Source": "⟪AGC0⟫ (disabled by admin)",
+          "Role": "children",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04306",
+      "Key": "ba010c6730c3b140943110b9ada5b9c3ab5666d02b25940973826b4522956038",
+      "Kind": "ui/display-local",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "b296493d9496ff9b6e401247fdcb2b11f1d4deea1334718a5aa12de677f2196f",
+          "Source": "Starting",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "6949daf50442af5fa1333d76b3d59ecb4d4abe475241695ad8aee85c77eea149",
+          "Source": "Started",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "0be1429c54dfacf9437664cf2c73a7f41a378e6a87d500b45a40dd9d1ab7efde",
+          "Source": "⟪AGC0⟫ ⟪AGC1⟫ subagents",
+          "Role": "children",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04307",
+      "Key": "1aef73f13357b3e135754cf9555979ba57187196db9955a593c3a3b3e00a8e10",
+      "Kind": "ui/display-local",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "61b04388f79ce32800b991d591a396996abf1e7b3bc5f760df3272d80fc0c9d1",
+          "Source": "Search Remote…",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "f5b4c412ddec2e6ef2e67258ed9ba7edad48b8c4095e89c610e5769de95062c7",
+          "Source": "Search Workspaces…",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "214a38495248f67f837e1711fa7246077a6b580cad8c234582ff9f58ed218b5a",
+          "Source": "Search Projects…",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04308",
+      "Key": "1e2c46543ed08e886339bf02a906a042e6cc4f6ce2825e25ddb2ce92077e33b8",
+      "Kind": "ui/display-local",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8ac627391d9e5eef26694c4da0f97a5c4b535654fafa82caf3c75855296240fe",
+          "Source": "Coordinator",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04309",
+      "Key": "c52883c0c80786fdac9e71c20bd03519aba24f93bd6557ef45f22cae9989c88e",
+      "Kind": "ui/display-local",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "06b8decb17f07bcb9dbf72036a3b57d54c2a09e761f44098aa49a6d1b91603f7",
+          "Source": "Last Updated",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04310",
+      "Key": "bfda61884c736ad1230fce243d34e364f24d0c6c0a0ff36c3a9737da5fc48669",
+      "Kind": "ui/display-local",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "9f3b05e7444f86743a2bccedb30fbfa9a213134ae1ba46dbe0227afe9cf1f9b8",
+          "Source": "⟪AGC0⟫ requires ⟪AGC1⟫.",
+          "Role": "children",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04311",
+      "Key": "ee8654a7e040e61423b2e009bd9fe14cc015b0cec90c56900a3cb2e06b76ac08",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "83d327427a8392d4a5a85a17a62360c38ad7bb67ec2b45bca6d6fa2ba8b5a303",
+          "Source": "Enable sounds for agent",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "7232a7489f5c624d7e70d004038cf919ce5b24238d5d94b1540706927a9ac818",
+          "Source": "Play a sound when your action is needed or the agent finishes.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04312",
+      "Key": "4c85d99e9d21737baebb16500a3adf0415d8d2b8e1c0864c9a1a0a4a45c070ca",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "99b5afeb7c36676b78d8f39aff1d5e0b6c85b500e8381b7ac458276de61a0825",
+          "Source": "Enable notifications for agent",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "330a3333f9312f0554848e59a7da2e2d4afdd4f87336ef94fcd635e222148773",
+          "Source": "Show system notifications when your action is needed or the agent finishes.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04313",
+      "Key": "5075bf4e71e259e485a9b985478d8bd21fa94a7827f868b7527eafb37d5beaa6",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "6722c6645cdeade8b39604542616dd534c9009f4f22f4be6bc4515d72711cba9",
+          "Source": "Conversation steps",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "a0a21c7d5b3051d32924d1b50d88040236b47a453f0756d61fda285b0e84e5f4",
+          "Source": "Choose how much detail is shown during a conversation.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04314",
+      "Key": "6081079fe5d1ad28ee029187dd28cdf9549e8e465dd351af2ddf3a961897849f",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "c5756ffab72901af0268f9ad83082950dc740bc928e4f13079ced8cbb1a0f46a",
+          "Source": "Custom context menus",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "6d7eeeba85431c360b5a18b7cd159bdb8d5a8280b6e5a0b27d234b7e72e3e83c",
+          "Source": "Replace the default browser right-click menu with quick actions.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04315",
+      "Key": "327a022f9454732a18d8847058b7275cb6ad5615103c977eb5d6950416e2c31e",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "ed34ff5fdc15d76eaedae044b026e4f6faaee4ad15e3a1e36d8fb92c39424bb9",
+          "Source": "Screen reader mode",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "2aa9f9a4c1777c152c7f959da5fc903643374d599fa11359f514606bccaced3a",
+          "Source": "Optimize the interface and terminal output for screen readers.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04316",
+      "Key": "09a9646d2355f6d5d2180b4331612b8279e17ee47bb5e8b6091484e5929a66c7",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "fefce30dad968ac6242b8e556fa5a7033ed2c6651b9c071251195d74b0169929",
+          "Source": "Conversation width",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "081cfa849831964bb02317dde826786f77c4ba18b7f7d0f497691f18b61b0496",
+          "Source": "Configure the maximum width of the conversation panel.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04317",
+      "Key": "6f412862b7b597adbae4ffd1abaf205cbf3ef086fbf07ac5363efb5017506242",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "7c155d8485c3288e925927b04c8461e2ae01c102e981c1599ca7e06d62a03428",
+          "Source": "Terminal placement",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "5aa7aa448110d2957ed8aa7d2410cadc0be3e3ef2e572482c78fe170c67901cd",
+          "Source": "Choose where terminal sessions appear.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04318",
+      "Key": "1e76ee907077b761f5a02091fb164ee8e218759c1f0f1c0307a49b63561b3dfb",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "ea1af355cf38f582a00023c6d13a07cad27f936cafecf9c256f97c9154e82b6e",
+          "Source": "Markdown artifact width",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "457e4a5702074ff3a5f18b0c9a550b1a979e6dc99dab58e860fe4a18c91bd810",
+          "Source": "Configure the default width of markdown artifacts.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04319",
+      "Key": "0d72521561d44f09ee63a4bdf5c681161b3c39ad12e67cfbe942f24fad3f99ed",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "75c093887080314be3ad26e27f6746d014e9094ef9c6f854e145b699af3f1af6",
+          "Source": "Context and quota indicator",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "8afe2f69b70d184bb36d5931170d6b60a068cd4b1b76698aafea628d13b5a5a6",
+          "Source": "Show how full the context window is next to the send button. Click it for a breakdown and to see your model quota.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04320",
+      "Key": "c7588cc911706699ea1a39b41cccf9d490adea09a086bb3a44d825232ea4c769",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "cbda3a254ccc97373ad67037e599662bbaefaa35758d6578e58e995d0f3994f8",
+          "Source": "Open links in",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "d0e674ae28f536c51c9311bf073c4090b151a25292eca0cc35e8f6e206fa44d6",
+          "Source": "Choose where links open by default when clicked.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04321",
+      "Key": "0eca9c57b31f7067ac60f9c7b7821136d39c0e547167a1eec3b746e05d2f5841",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "3f5c6f43f0da9d18c4938f3385c86028a0a78dd0e70274deaead6fba62a9ee18",
+          "Source": "Enable browser agent",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "8e5e260e5f8dba7fc5aa081849985f935ee661716e531a21082d4dac520ca367",
+          "Source": "Let the agent open URLs, read web pages, and interact with browser content. This gives the agent access to important (and often critical) knowledge and methods of validation, but any browser integration does increase exposure to external malicious parties for security exploits.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04322",
+      "Key": "f286b94835c5ca17f7492be7759959526477b5ec9b400eb1827f6c55e1c7d8a5",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "b8b56831cd36e87f69f01bc9a601d7263adc001d9e28620d7bab1e29cec8648c",
+          "Source": "Browser JavaScript execution policy",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "13a49149acd1096064247e1a13dfb831a7112c967d3b9275a3fed6de33a7ad1c",
+          "Source": "Controls whether the agent can run custom JavaScript to automate complex browser actions.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04323",
+      "Key": "409b01d46b2419ec8515ae5cfb1355a54879db0b6e158614951ff1cd8e605b2e",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a64848e11b22c167a5eeb405e32a67c5e4927b130925aa4daa2ea5a84ade823a",
+          "Source": "Include Jetski default customizations",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "8554a5c6b15c45e08d811792e70b5c79cdd0319b9f55bd6f9429e6683316f699",
+          "Source": "Include default customizations, such as default skills.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04324",
+      "Key": "124f9671dbc55aa32c90435af807cb2c5e94af6cf930a0960391d4cf77e51746",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "611c92f29a064d9459dc09fca5c68ef8020b3bca16c1ddd756dabbf175d6bb25",
+          "Source": "Prevent sleep",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "65f181971f01a23b50be96baefc2c92128155b8badff70c71776b8370075a4e2",
+          "Source": "Prevent the computer from sleeping while the app is running.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04325",
+      "Key": "e55e88aa786065c88a3d0d4a52be95fa42c5cadd61d82f7e6096d462f36fc80c",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "10fcce8e261acd1077192d5a409533631984eed9dfd0972f469d25d986945107",
+          "Source": "Keep in menu bar",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "a9b11413c6299bbd0721e76ba1695408002daf25131f0bc75d53f4203d9165e3",
+          "Source": "Keep the app accessible from the menu bar and running in the background when all windows are closed.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04326",
+      "Key": "f5be30a01b51f202943f3978dd535cd24722c0715d7494b2a2899dc8a55136de",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a5c2be88eee5f338d052b3ac56b35e3936664039e734ea79563caba15e17205b",
+          "Source": "Automatic check for updates",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "41b9ce94ff523826a91b2eee0c485e5914c55fadd3eb542a1a5b5ab9513bdd7b",
+          "Source": "Automatically prompt you to restart the app when a new update is available. When disabled, you can check for updates manually from the app menu.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04327",
+      "Key": "8233eced50a843ef4c848223821f3d5f9648bffaba0546602e5cd6381a4a8048",
+      "Kind": "ui/setting",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "c6e4dc78a74fdf2c729a896e2725cea5323b15ff2964f89db4bf2ad293cf2a9a",
+          "Source": "Default Cog repository",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "f8153eabba448ea4a14841e15124304566035bba8f15bdbe32a139e7c685f890",
+          "Source": "Git-on-Borg repository used when creating a new Cog workspace from your initial prompt (e.g., chromium/chromium/src or android/platform/superproject).",
+          "Role": "description",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "5eed0c98a66800ca1d7e66a3c92d95890da2b3362a9e558481564975647eed1f",
+          "Source": "e.g., chromium/chromium/src",
+          "Role": "placeholder",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04328",
+      "Key": "3292fde65b9d8898533c6ef47ea1f0901bd0d5d82fd32dabe2edc6991dc54bb4",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "c5b97dc80f58e689ae61109070c7b6d31005eaa283017a4775f5edf47a032742",
+          "Source": "Delete all Remote Agents data",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "9860a7dc128da8914d3b17c805f8dde9187d2cb99f0ecc570bec956929858fbd",
+          "Source": "Permanently delete your remote conversations, projects, scheduled tasks, connected plugins and settings. Data in the desktop app and your Google account are not affected.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04329",
+      "Key": "6ff49feb7ee6301183f986351e5854e6218e4dad34d832f80e47d95defca1515",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "83e52bafb41e5338a274b80e5cf4e5bde62028ff13e7f96f687d799b9e291ca3",
+          "Source": "Enable telemetry",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "e88d0c21fbf4a12f5656ab6779602246a008a754fce774badf065d8c0994766b",
+          "Source": "When toggled on, ⟪AGC0⟫ collects usage data to help Google enhance performance and features.",
+          "Role": "description",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04330",
+      "Key": "646b6cbe7b4714dc53509822396d36ff2453137c8715286444b5a3a3632d1568",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "d940cca28a511f01acf991b3e4bc3bc7430cd8daf51dfd2e4988a49ed0a98edd",
+          "Source": "Marketing emails",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "c7db48e642117fb01439b91b0be8c7a9bdee799d8b55e5195b0529a490c2253b",
+          "Source": "Receive product updates, tips, and promotions from Google ⟪AGC0⟫ via email.",
+          "Role": "description",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04331",
+      "Key": "33780dcd6b0844900937c337238260b68c6581a4086a37acb857a3671576fc99",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "68f19d7635862431c0ebb419d7f5fa204bf2c2f965f235ddd262b77e78b53756",
+          "Source": "Your plan: ⟪AGC0⟫",
+          "Role": "children",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-2",
+          "Key": "bbfb2598ace3649657d5fc13a74b2b061a29968cb531633fbe5e621699c39c54",
+          "Source": "Your plan",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "b5b18217843c8f07d61a86d07c26477333ed870301d7e1493bbb49a8e66d143b",
+          "Source": " (ADC)",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04332",
+      "Key": "d5e56f0ae26206c90cd2d08d983de07773e22267856f3535e71bcf11765d37e7",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "f6a1e1efe37b873a53f7880be3f34d95bdf6e1be56200f9b5d976f107ef827a6",
+          "Source": "Google One referral",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "6f042aff3e1a704154f08f125396bc092fa744078dce1079feecfe0888eadf70",
+          "Source": "Share your referral link with friends",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04333",
+      "Key": "de94da7cd13a98dfb744263a6d7f044838fb4efec4046afe05673a7eafed1bec",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "446c5c20ca52cc690ae69b2ab038f89935f6cbc287a1c51b16c16675b697f6e6",
+          "Source": "Project required",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "fb40c166a2f24bec2f87282cbe038c8d2c7fbe64954b88dcf93e9507d8017806",
+          "Source": "License required",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04334",
+      "Key": "627db19323f7e7bcd15081387f8646afcca6e11878af606405912db651c0d88b",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "ee105a89a8e627f2be8d0123941e328b6986067bf1907e36419083c79dfb2aa2",
+          "Source": "Not signed in",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "418711421a7e7eed0d2bf947fc7bc27b90c45c1793d9c05a66fd63fe978772b6",
+          "Source": "Sign in from the ⟪AGC0⟫ panel.",
+          "Role": "description",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-3",
+          "Key": "b191ed9b0472e6792a2824022cef25408e322fa87ccfe14498abe3901925af59",
+          "Source": "Sign in to use ⟪AGC0⟫!",
+          "Role": "description",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04335",
+      "Key": "8b14e3a840b1bb3f7c78d15dba38b414e77b4a535a058033bd53a07f81369f41",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "461367e29536721086e0918fe05badc846245ed648ad5459325272b04e2e0f3d",
+          "Source": "Notification settings",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04336",
+      "Key": "a9925951c8d049921c4e14b3fa9775386907ab414c8b4cbf0468906f0802862c",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "2521c769228765112a3d6be8282087903fae2aff070ec5723b1d77257b9fb1da",
+          "Source": "Device name",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "7a05384e76dd4c1cdb7c2b0400f130c719373875594d7a219d3ec793c1c19ef0",
+          "Source": "Enter device name...",
+          "Role": "placeholder",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04337",
+      "Key": "a3688890c933855db2197614e8cc72be529629f6d8fe77a2c6d4f499e34ad8e6",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "4cc2a693c3160a32534f5c5704b728235a504d47436119e0a683bf97a1022732",
+          "Source": "Device name",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "104845bcb4aef2e9eea086a699aa23f5ee5c0c90a22e190d69c183793b44f919",
+          "Source": "A label for this computer when you connect from another device. Changing it reconnects.",
+          "Role": "description",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "976d051321b795f18905ef7f4091521e51bf236f505a10284bf216e78a3c42dd",
+          "Source": "Enter device name...",
+          "Role": "placeholder",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04338",
+      "Key": "eefa1ddcef1195762c3b6b84f5833ccfc3050c6156bd700fded0c759d22bd677",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "18b05be7fd5f7eae6075c4cb4ed4cbfc671a7e9328e506815f56475a612f9899",
+          "Source": "Disabled by organization policy",
+          "Role": "option-tooltip",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "97c383814cbed28bfb40442d4e36aa246e518585a2534358aa34b70855ad97a4",
+          "Source": "From a plugin",
+          "Role": "option-tooltip",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-3",
+          "Key": "221a880cf681957920fd524deee1fc459345231000bc18b02660f39e88862a25",
+          "Source": "Terminal sandbox is not supported in this environment",
+          "Role": "option-tooltip",
+          "Shape": "lookup"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04339",
+      "Key": "6d7c58b615b077017695ee272c76425d5343b2b6840b3c8d2dce783e4cb25873",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "f7da2158d51c72f05506d5550ceca0d6caf417f307fccb3305d2125330dd4cb9",
+          "Source": "Browsing data",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "68629786f5f5566d6480b451454beb2549d3557498dec3cbe33f5b826dc3ab37",
+          "Source": "Clear history, cookies and site data from the built-in browser, or manage cookies for each site.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04340",
+      "Key": "f8366767ffbae9c7849ef1f6f8f3cfa6411a109172b768e7a5dce0b3eac7d37b",
+      "Kind": "ui/p",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "e38bbefa93c9782a70cc058980bcd0126703d61733443d769d9e3af999fe7f5d",
+          "Source": "Cookies the built-in browser stores for each site. Deleting a site's cookies usually signs you out of it. Other site data (local storage, IndexedDB, cache) is cleared only by Browsing data → Clear.",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04341",
+      "Key": "9a9929ebc4982fb7c41a07ffa30dba79a1436982e126cc25eac5edbe0ddc4357",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "5d1ef8c0fa0097b75ef5eab27ccae6dd4ce1cd901cad43cc9ef2c226810f6e88",
+          "Source": "Browsing history",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "266f05240a736a7560c7b98b1450e34854e0627c6d12e4767a78a0e079e15edc",
+          "Source": "Clear visited URLs and autocomplete suggestions from side panel preview.",
+          "Role": "description",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "c8924a6cacc0b83f9408806b924b33a0808392a09379afdf34260b29397463bf",
+          "Source": "Clear visited URLs and autocomplete suggestions from the built-in browser.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04342",
+      "Key": "6c32656b26335a46bf41c441f6106df845ccfe63a4803e4e1ce5fd0e03143129",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "76d9cdf868c963fa0e8cacf3174274e48839d6fdf712a8d03054092ec53fa7a9",
+          "Source": "The browser subagent has been disabled by your administrator. Contact your administrator to enable browser use.",
+          "Role": "subtitle",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04343",
+      "Key": "85065838a973431a138c6e23068b3de8d166253863e782de5c5fdc71030e0c36",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "10f5884d00d44958deba8577b7d31b788ffa9a4d247d216ae38303b29cbfd33c",
+          "Source": "Browser actuation rules",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "15071f58c235e4450db8e121b37bf6af36519097206f230c3a6484194de2ef1e",
+          "Source": "Configure allowed and denied URLs for the browser subagent. It runs in the built-in browser, so no separate browser install is needed.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04344",
+      "Key": "166fc2c16cc02806002e3d468dd967dffe6771c9598a9eae9c5e767dd5391937",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "492e7d7800157341cbb2b4a4354fa1191f982f274d9895b5326a16a42c090399",
+          "Source": "Operating system",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "78ce609f64a0c725451d1fca79aef034595fbb96a84364b3d8c4888c684bd49d",
+          "Source": "Simulate running on a different OS.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04345",
+      "Key": "a21507795e7b5623b645a95a49ff170d05e738b356cff611a1a8ed82ece16658",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "566a968906ab57932131c0b04b91be265ff71a293cde212158d140a7463de00b",
+          "Source": "Host environment",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "367edb5290dd1378287dad868372b840c9680ff9dd6e6094777587b90e0abd15",
+          "Source": "Simulate a different host (Electron, desktop or mobile Web, Extension, remote control, or installed PWA).",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04346",
+      "Key": "72a7c93c28b919b57670ba84e27cc78049595f09ea345233129620b3f6142668",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "c72acc4ba2d1af13e81705479709cf69e52ef88ad90931f94951f68db9e00ec4",
+          "Source": "User type",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "4b52e0771f919f4b334ae6824e2263752f812fd2a5822b094cca75b060112f32",
+          "Source": "Simulate a different user cohort (Google, External, Enterprise).",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04347",
+      "Key": "9be2523a96d617cbb8a1a16044dd79f267f0918686e4bedd1836c208dd95b057",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "d461988547feeb37d8e34d177466c020a56b15211d956d52613b31c39a08b8ba",
+          "Source": "Default (Gemini Pro)",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04348",
+      "Key": "3f3595b9ca794ad1377001dfc482b8b907d385562503236b7f6cd915aa86f624",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "50105450e14cc3baae8fec7bdbc846b5db556b6c2ee1b1c0820ac42ddc908b8e",
+          "Source": "Model selection",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "99a140b2744d63b1afa3cc2fa6828f7e432b413be358a2c5f2c2885cad3ef478",
+          "Source": "Default uses server-managed routing and Orchestrator quota. Custom pins specific models for orchestration and execution.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04349",
+      "Key": "b171eb813a5dbb02e940326a04be70ea41ec8429bd2e6955d68538f6c92439ee",
+      "Kind": "ui/tab",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "42764b726905c5f1b43913f25c55b99c4b4f86d1573bff087718fd53c9b88f54",
+          "Source": "Default",
+          "Role": "label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04350",
+      "Key": "fe357e156006c5b83cfcfeea92f337ef38331c977e4d55069f42798efb4dcc78",
+      "Kind": "ui/tab",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "80e272a7782855a33d5627c725af0f3a842d9b3ef4e136bd855f25ab6ced1574",
+          "Source": "Custom",
+          "Role": "label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04351",
+      "Key": "4eceddda6a8a17d3728ef68363425aaad020dfbb50d2c3170b0f8b0197f72fb0",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "df792271e46291e0887ea46b437c461d4952b97e0e1717a91ad33caa9cf1aa9c",
+          "Source": "Orchestrator model selection",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04352",
+      "Key": "63f90fc15569a8f9fd131471a497725d0fa2423d4ede74d3cec48c3dca2c230e",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8f9dad411212c87e21c549cc60ed3a5c0128609df8b19fc536e586bd53ee5c3a",
+          "Source": "Your plan: ",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04353",
+      "Key": "f03b5a1bdb6275e01dde52fc2ab30663866157e94e1bfee475724ff455b889d4",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "312a7b25c72388650865b06a41e94c34242c486baee3f8d8150ebe6ce7405927",
+          "Source": "Enable AI credit overages",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "20e99a51c950a8c9be1c8a268a3dfabbad02900fa8cfd0499ae36037dfa2332a",
+          "Source": "When toggled on, ⟪AGC0⟫ will use your AI credits to fulfill model requests once you're out of model quota. ⟪AGC1⟫ will always use your model quota first before using AI credits.",
+          "Role": "description",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04354",
+      "Key": "7c6b08478dcde0265de886fdd5ddbd57ae2b06533c682b38ed6aa42686d0d51c",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "cc577ac7e7f2001d2a52a09c9a2f69014202a72814da2ccfe354d818c9564e70",
+          "Source": "Available AI credits: ⟪AGC0⟫",
+          "Role": "label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04355",
+      "Key": "6de5689075dbb7417a30f82482f30c7969911cb1851d5a8b8a310ea178e30cb2",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "bd8488d80754cd78e4fc4fa9cbe727fc56a2de74345f284a5b025150c984f07a",
+          "Source": "Set the volume of agent sounds.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04356",
+      "Key": "6affcbe8de101ca619c18da9d0df09ea9294ee6b4632c11195f3fefa579469ce",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "2fa566b5ee0ce6cd63c3116e4dde1bfa5a8d137b9aaded71b4f5ec304e2ca6e8",
+          "Source": "VS Code keyboard shortcuts",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04357",
+      "Key": "34f845a86e44e3151e6e25f4e7522d59f1cfbc4f03ad90ac032c9099d88a657c",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "f18154c1f0dace64ff8f41b8f36446f6de1374c68cea8096d210c3bfadb2a4f0",
+          "Source": "Remove ⟪AGC0⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-2",
+          "Key": "55b5827ca7c198ff3ec6c2e577fac01cd071d524b85be9027409f703ed113c04",
+          "Source": "Move ⟪AGC0⟫ ⟪AGC1⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04358",
+      "Key": "16ffc4f84ffb80f35d6235e9de89be0b8bf5385105132af0d21ba956ce5848f5",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "e2ed9c0fb75070f430e40a53ea3f84b4fb0b4f7fd6fd9df888562bab21b63be5",
+          "Source": "#1 Primary",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04359",
+      "Key": "cafa4d65aaf34fe5b53e2b2ffb3030f0096e95468ad2c1070d5bccb2c020f056",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "3e1430a65fce435bd5fb414a29eac0d5a7149483192f8b1b261b21f8c8af582c",
+          "Source": "Selected dictation languages",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04360",
+      "Key": "34504c42e6b19f47da5bb692dd0e16a5082cc94006a0a46a70a6ec01d815d663",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "255e83ff0de3e11efc878c482778714abc166c48c941cfa51d53cea00f75b286",
+          "Source": "Auto-detect (browser defaults)",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04361",
+      "Key": "b67fa23e830b98ed1eed94da02a00b7191fa9086233eef78c8db739dbe87dd45",
+      "Kind": "ui/input",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "008f5b7ebe0ba91d10f0bd6b16b633070ffa63f4763c1cec7711845e4cb9c917",
+          "Source": "Search languages to add (e.g. English, Spanish, 中文, yue)...",
+          "Role": "placeholder",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04362",
+      "Key": "147be73c5bc47a13dc1dcc6853ddfa97bc8b3cfa6d7cd160411ab42ea24353f9",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "607200d1d695ee03fa076eea161bb3776fc9b64ca54594ad8e00810eabc63757",
+          "Source": "Toggle language list",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04363",
+      "Key": "e388b8bc1ae6ee7e14828e4a06836aec4117364f0251c587b12d7c5297752ab0",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "26774601733e8f36ac6f13595af665cc399ec0959a3e41df403fa672b8721a92",
+          "Source": "Dictation language options",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04364",
+      "Key": "b44a8c68ce29c6c9a322e38e13611c0bfe9410634acdfb0445056f66f0a86b26",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "7a57f93ed3db77bac91662d6a3685f9c16a29954babace8b36809c0576e303f1",
+          "Source": "Available dictation languages",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04365",
+      "Key": "3381aa70d588de2bb68488ff52f590ab7969c8d6a8cca7f0ff97da219e393626",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "b9434e895bce0448bbc42917b3d6cc0efa5be7f8ff56fa4560d49bdf75535196",
+          "Source": "No matching languages for \"⟪AGC0⟫\"",
+          "Role": "children",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04366",
+      "Key": "44f5a85ff8616aba2b6143bb91dfa739e54dd042f124f68938b115aec1794939",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "4be0d403f7e6b62047ad0c6684b049b3ea9c60c960a4db8c3821a52a6aeeefe2",
+          "Source": "Click items to multi-select · Drag or ‹/› pills to reorder",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04367",
+      "Key": "ccda3576b603b8eba55bb0bfa80365b8ad151741b57a731ed8005334f180daee",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "6509ba52fc43241744584ab473415bc6ca463c20f5b212a2911750909f9d7139",
+          "Source": "Dictation languages",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04368",
+      "Key": "2753b012c2400568c91393428b6c2c6cf345e328789d272e7450ee4bdcebb163",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "f45c71d1fa359c1b1a1a95eba57f5840714a6bb7a88cf506cadcaa14f1ab9d84",
+          "Source": "Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04369",
+      "Key": "6d7974eff6110b824ea66d0e0a7ceebebfc836e17d903c1f1ab26d3a45a396bf",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "654f14424a66051bad1c529d2c78d31e67df12214a03958383a03614232f8d90",
+          "Source": "Reset to auto",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04370",
+      "Key": "bd0876292c122e1cb7cab194c810215f6b8602e78ee1bf43efbeacbfc9d7dbdf",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a9dc48ae4f9a810c2c66dde00dbb8415903d903e9d93eb7957382fd15af02a8b",
+          "Source": "Name unavailable",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04371",
+      "Key": "89f0fa9766104138b15474a35cbf27c17c455dd07bb738812e5a8ce709b36364",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "08351541274f97eb867e20c2909c11643f88287b14f749d5464b827d14cc91e0",
+          "Source": "Revoke: ⟪AGC0⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04372",
+      "Key": "0c486ee1e138425e4f91b860fb550e30140d254aa3648c4452f584d9f848bb43",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "bf4c6ad34b8f29104a3bee0aebd98c504d0f753bfb7904a1c51fe8a5f1b75443",
+          "Source": "Revoke all: ⟪AGC0⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-2",
+          "Key": "8971c760b2fb358bf5db60f9112e3cd98caef3477b1041f6336c87d5483cb116",
+          "Source": "Revoke all",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04373",
+      "Key": "f43cb74b5e5b50a0683f538afa877b86803aa153aaf944cda054aabfdacf88b8",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "d8242d27febfca808e9aae28ade7ee693f39594de5b79a1855a2c34e44bd4fd4",
+          "Source": "Revoke all: ⟪AGC0⟫",
+          "Role": "title",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04374",
+      "Key": "ae2c82e6e0509b1f13ed07506945b4f204e9eb1bc2f206f7d54836b896fc04b6",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "9b7f46030acf7edba457f6238f12e68c7d284c0454344034de5cbc6b5f92a4ae",
+          "Source": "All ⟪AGC0⟫ will be revoked. The plugin will ask before doing this again.",
+          "Role": "children",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04375",
+      "Key": "a4d1183abd34028f17cfc0905d98c99bb819a25826b5eca5e94c9435fab0c807",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "1ee2e13e4f2d9d3a76786336702ca54549ee3278c528027c7ae86333273be41d",
+          "Source": "Revoke all",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04376",
+      "Key": "3f4e847cdb3e4023d94c335f17f738365a8712ee459f42b2a5cb87b056e67011",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8073992645f8d9b28e6c6266d70d725a7a31b28afdb31b06abab2a123dd6160e",
+          "Source": "Allowed by you",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04377",
+      "Key": "82b5d310c23732f3bca3c2044873f6958d97bb79c0705287756a7787b5e8da24",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a5d22d091c52845e61ca576c5d6565b55a0ed287bfff6745bed2f9b8a4f77ea5",
+          "Source": "Nothing is always allowed. You'll be asked before this plugin makes changes.",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04378",
+      "Key": "c1455b24a98d8654c85b14753853befb8dc39e1dde98fe996a4b3b1204f114e3",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a67aedc2ba6274b2574dc1110e1b43bd2b87b7897a760e5a166d781a392b04b8",
+          "Source": "Included with plugin",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04379",
+      "Key": "91949f8a7291f09b869ad54d385ae50d971afed4bc889d8b35fe42da47e03a33",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "c78d8de99dbb853c005b128903b0513de26e44a61b4086e73814f0e725faca70",
+          "Source": "These come with the plugin and can't be revoked.",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04380",
+      "Key": "5d3fd44ae7f8f09274238225b5e8c185331c56db9509c8026ad74d2eca47269f",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8ede1205b12c57712299cc1477b6d8c370d276abbe1dafe901c3995f8332acf3",
+          "Source": "Plugin permissions",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "6f7beb0fddc219d4243bc75f377f316a3f34b0f7325939b11d59a75086652442",
+          "Source": "Changes plugins can make without asking.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04381",
+      "Key": "61ed3f3b69ee1fcb49ce5f279351db27eb4fe5c7293aec91fda733e49f86f510",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "e8e52348d43534f7502a526cd08afe29a97292faf0d61d8638762bd24a321231",
+          "Source": "Plugin permissions",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04382",
+      "Key": "6d3276cb284b7d672a259a8b0697992a616756ab981a6d2e29d61d3ee4625936",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "42532180777b565d289179651f007e3d547e1b9d2f80f5cc9b0207e4ed5f586a",
+          "Source": "Try out early-stage features before they ship. These may be changed or removed at any time. These features are experimental, and we make no guarantees about performance or functionality.",
+          "Role": "subtitle",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04383",
+      "Key": "17fb49872903c8745d379036661012ce0b58b9ff8fb6cb91b3de6a9b4f091c75",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "e1709961e0ef03f34b1075cc40178f65049c89048f5a26e392fbb1f3c32fdcd6",
+          "Source": "Include Jetski default customizations",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "20be7661e616cdef124acff85eb0bf5351c20e21f697f9269797cd552c35990c",
+          "Source": "When enabled, the agent will include default customizations, including default skills.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04384",
+      "Key": "b8393d47adf215afa13ac4ba4b1d8ed8d15b3e4e08fbd22a0c428a8c9766dfd1",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "d8a2a396b175bd7266eb9aca88f14dd462b54eaff22adbb2984563e7b38d5df7",
+          "Source": "Build With Google plugins",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "02f93e69b6d09101bc3ace405d3158fa04312d97b5d649a91cb83fd904664d86",
+          "Source": "Browse and enable plugins from the Build With Google catalog.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04385",
+      "Key": "fb8a9517fdbae837f04ce8f26aff44adc649f7ae701b836d9d864ac70179a653",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "5ef08f7d2d4261f61579981baf4107af04f03558b81a0fb4d5327e1c3f8dd884",
+          "Source": "Manage hooks",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "1d03a940c0660d81dd3a1ec7e36c55e4365221d387bc06d2a3d0211e7fbdf28b",
+          "Source": "Configure hooks that run on agent lifecycle events.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04386",
+      "Key": "5fe586a4f567b6b1a779f7885f23682841f600805bb2f5fab13d3ee9ca4c8df5",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "bbc649e72c14c4493ff43111838de026f32f71a5ae37153d5d107947d6cea7bf",
+          "Source": "Minimize",
+          "Role": "aria-label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "5c3e9f197cdf3e8b66d03592e74b0e2e10ae95615c74c2fdd6a97219c9696ded",
+          "Source": "Minimize",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04387",
+      "Key": "c78a7e433768dcb3401a9be33f7e0ba6c78cc99937ca457ef04986bc93573abc",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "6495896a2f619b8d75ff7d25f94f98e364cc8acdfa962c5a39ce4e00ad0a24c7",
+          "Source": "Restore",
+          "Role": "aria-label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "2f7abed3527057e3e18487d046b79ca5e0c25de727136522238019a1a3a8bfe8",
+          "Source": "Maximize",
+          "Role": "aria-label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "5159cb4f8ab8d289707c684477ef70f6b60e4c8a767fd231ac9a082d3464b332",
+          "Source": "Restore",
+          "Role": "title",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-4",
+          "Key": "927e595229781f631ae2d2b027f261d9c1c00f04dcdd3ced2858058590cd9487",
+          "Source": "Maximize",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04388",
+      "Key": "8f6aed1c04b49e8298a7f1bbc3d313d3adc91664bb3f347f883e91805694c1ed",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "c2d00c4fa9403448b693c94a238c688c60de4d6e708297ff78ee50fda5e4beda",
+          "Source": "Close",
+          "Role": "aria-label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "08778ab7affddd688a7dd1b95cd8a8c825fd965f020c1b3cc42053f417bb07c2",
+          "Source": "Close",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04389",
+      "Key": "2a9c1d32a5d83d142817abf5f7e61e1397df71208eae17b83f2a466a0a1627da",
+      "Kind": "ui/sidebar-pagination",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "9cd114d92cd48aee292cc59022b529d2ce4fba1465f18512d0c86c7d9adcc997",
+          "Source": "No agents",
+          "Role": "label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04390",
+      "Key": "5424a6182aa0a4a61b5a3604f7d14f3607042198f5bff8d24841d4912c0423f9",
+      "Kind": "ui/section-header",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "e6a351b65f890d7c654edaeb29a9c18b46786d216d4364eeb8a09a5d702884bc",
+          "Source": "Agents",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04391",
+      "Key": "47421a9f063b469026e83c0d450bfd17799cfd9a0c44b686d9a2cba6d77d1dab",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "415b61f32f9472ce78c080b29a0561b52d8f171c5cde5c027fb7b05b545ffd35",
+          "Source": "⟪AGC0⟫ waiting on you",
+          "Role": "ariaLabel",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04392",
+      "Key": "bee74d0f018e0b5baa7f40affaf9ac2f7b77ca2ec6efdc84194710e0918a40bc",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "b49ec0e5c42004b56926992fa35bdbf2292e163567ce70178fffc26b7ee1e352",
+          "Source": "Active",
+          "Role": "title",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "6cd702d78c156ee95feaa042e7fb46c010f358e2fe3d69bd22a9fe42e87ad573",
+          "Source": "Provisioning",
+          "Role": "title",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-3",
+          "Key": "da26a33cc51fde6bffd840f6b1e56a599c0f62efb87bdcb816f2bf198327cd04",
+          "Source": "Updating",
+          "Role": "title",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-4",
+          "Key": "b57e12e87b71808c5cc8d1b8203d812751fe8970d54b0a3e8a9e7ecf52842180",
+          "Source": "Stopped",
+          "Role": "title",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-5",
+          "Key": "1ddcc0458ef59fe9c386a1f077a4b3497cae00ac203d30731d7a7e334a7bcb2d",
+          "Source": "Failed",
+          "Role": "title",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-6",
+          "Key": "4134751854883786c3bb009d7a3d3aaa0664b13e2cfa9b2b9a0c627f0717d8b6",
+          "Source": "Disabled",
+          "Role": "title",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-7",
+          "Key": "2724ccc9c3af492554d75411c29210dbec6790d4e27763d210801edfa0d409b7",
+          "Source": "Active",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-8",
+          "Key": "5f5893c9c0edcb46534a1b848688003a265a0286f6f39d3a6be69fd0b1453808",
+          "Source": "Provisioning",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-9",
+          "Key": "c958bd3fb6641401094e9798975ab671d718a272176905c9f0b0aa6b77037dfa",
+          "Source": "Updating",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-10",
+          "Key": "04b2385e32b85f5fbde2d822df764f648523082c602787aec0430a545a2e8db9",
+          "Source": "Stopped",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-11",
+          "Key": "90fd9495196ad85b7d9575f6566ac65f4fd619a71aeb49a378c300fa5d4440b4",
+          "Source": "Failed",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-12",
+          "Key": "1b43946edc44900bdb475b36f012cc352a9b53a91984ab84fb9f3947998acea2",
+          "Source": "Disabled",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04393",
+      "Key": "6d25aed04b547cfe2e4ccb0ddaee88438d9027d09c98d2e6c389f982ea7ad59c",
+      "Kind": "ui/toast",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "2fa931f22d42b2234b44d00002ee3a66353109e65eddca94270bc99e43d21046",
+          "Source": "Failed to send queued message",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04394",
+      "Key": "bf20b8696aa4d38c2791b67e7f9a9d4e7b6f3619f0282585375780976d76bf07",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "74df4fac7adc18e5b2ea8c1edf0dd73c2beb10631952755ff5425771361c620a",
+          "Source": "Chosen",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04395",
+      "Key": "3544b5656037716fd8af1953255cd6913355825e91c67c8a1d75c3bccb55212c",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "c64a093a0e59b64ef03d37f81b27478a66ac0c46a82c77c7417363f60b28b8b1",
+          "Source": "No longer active",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04396",
+      "Key": "7a4dcd8363b1b00da3cafcee78d0e24770d2d43609d4a87671a802595ca51bf1",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "bddf8a14ef93a832e571a0c08a220a7e8cd0494590de3260b06027636af003d3",
+          "Source": "Dismiss: ⟪AGC0⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04397",
+      "Key": "90285694f69df02fe6936f858d70ea2d1e30ace61e89bdea9cd6dc51a13acfa0",
+      "Kind": "ui/input",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "40666b50fc58a5d8ac1e15898c7eb85e2961fd2e0feb0cbdb3f8dc64fd366e15",
+          "Source": "Type your own answer",
+          "Role": "placeholder",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "0dfd53f829f42a2ba036869ce75414a141d6932ecc83967f4645f04769787b35",
+          "Source": "Type your own answer",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04398",
+      "Key": "97a8d9d5a22e971bf16e1d9fb89e098a66bdf397022ecab5f60c20857c0110bb",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "e577f224fc7caff13851826fe930805bb64fd2b2335e286d807aa852697b4008",
+          "Source": "Permission",
+          "Role": "label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04399",
+      "Key": "abf9786c506e311c4fb5f92eb790f8895f5b8e70d95fb580a21c1f267bf318d8",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "376e6c7d0938f5dc773cde5d1c27b53c243c2856d3981b1013008aa3cb8ac2f3",
+          "Source": "Command: ",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04400",
+      "Key": "2455da2bafcf983604883e7f0f51ef550171a0af412dcbce44a8d1277687d213",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "6324cc19fcb3c07e530fdec232fbb23b914ad8e02d62b7e854fbd1ff81242a07",
+          "Source": "Confirm the command is safe to run outside of the sandbox with full network and disk access.",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04401",
+      "Key": "2e0dad76336f051bd41c00a2b40c8a22263acb493a9e3b0ace883f0eeedb459b",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a28603c2064188ebdd7d7a7856dda9bb974471577f89fc3848713449054e4b4f",
+          "Source": "Permission decision",
+          "Role": "ariaLabel",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04402",
+      "Key": "51fe932b6829fa095b2c3a25e609540eae0ec86a99fe30d9eb4cf8db331ffa98",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "28ce3f790fea90f1edf2ada2f554ace3ae59667df43de557babb0854def06773",
+          "Source": "Deny",
+          "Role": "label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04403",
+      "Key": "735cf976f1dfaa8bab9bdd3daa34d1276de3c585ab487b7a7634565713fd1f24",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "272fb8d21b2368503cac7e9c0331af23ac5f4910659f995c294c4871e71f4b76",
+          "Source": "Added",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04404",
+      "Key": "0610f8439ed39301590f966d454ddf1f84231c4ce60599896a992031bde45636",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "1e4daa5e2dd6316fb23a560d6673e5b7bd9068f0c290eaa31c748efc4f5c9196",
+          "Source": "Applied ⟪AGC0⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-2",
+          "Key": "7eae7b5852f29518bed7acaa41aa2af9155941065b6a953e9bf3d2dae5613934",
+          "Source": "Apply ⟪AGC0⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-3",
+          "Key": "5994d2825b8e4c1890f1d74b33b843ef2ef45178ab77c93d4872c751349c27ef",
+          "Source": "Applied",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-4",
+          "Key": "b4947258288dca0c0807621c57b335de2c57f55043b4c92fc8f60b755e2e876d",
+          "Source": "Apply",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04405",
+      "Key": "ad9eb94af1b90f1097623284296fae1c6395d5a0c70d9e642610d88aeac9330e",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "50f4fa2a5af75c4bf375074a161709e6c44af7ebe2ff6da2b72b56003675302f",
+          "Source": "Overview",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "fae2645f8a49d321924835a6234f4861c83e717f5fb9a50557c38894e4318c35",
+          "Source": "Accounts",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-3",
+          "Key": "6d0f5ea34fa763be3dff153fdb1945cacda76148eea3ec9f8ab744be13edbb65",
+          "Source": "Skills",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-4",
+          "Key": "0b086aa46e340524226a7ff1d85929b6da06225db1d0f6d365f46eaac2826230",
+          "Source": "MCP",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-5",
+          "Key": "401ef31206731d366844f2414af2f49db0a6b9b8c21e6e6e8f065fc602eac380",
+          "Source": "Agents",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-6",
+          "Key": "90c0c817235397ab2726a6d2e58874eca74bd4e05054c2093f8df4a3b570e4ec",
+          "Source": "Hooks",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-7",
+          "Key": "25271226d411204dec03a9323fb2efc07c6f2150fdec4075370737f47587116c",
+          "Source": "Rules",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-8",
+          "Key": "e7ce3250a726768c1789884f352c7bf59087900bbfe1af9ad582870438e6084f",
+          "Source": "Permissions",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-9",
+          "Key": "6ba6102a1b3389ac103f15ac81c1fc9c98e8a1962734e42b4e525a8769f58ce7",
+          "Source": "UI Plugins",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-10",
+          "Key": "a7cc30c7d6dedc921a046dacbaab33770c22c07cd925d58946d594073cb762fc",
+          "Source": "Automations",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-11",
+          "Key": "9b3f3d6f47681e8c56937b1e1e12269cc0ebedb7a91e55d19176008584393b7c",
+          "Source": "Context Providers",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-12",
+          "Key": "8f1f655631dbaca12a19080dc056e237dbbccc55363788c0e7befe270b8bd00e",
+          "Source": "⟪AGC0⟫, setup required",
+          "Role": "aria-label",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-13",
+          "Key": "1e6092398e7132728f3743fb4e6b0fa2db4e612dcdea05c4991ad27b52e1a806",
+          "Source": "⟪AGC0⟫, error",
+          "Role": "aria-label",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-14",
+          "Key": "a7e1c104f140f2beb50d0d0e53d28b70bbed1a46edfead1a5ea34745f54d2c0e",
+          "Source": "Overview",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-15",
+          "Key": "0be06b921a82d4a82b1738af8173daff84f046d1bba02799d041960ab736a18a",
+          "Source": "Accounts",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-16",
+          "Key": "a3de5b871c23f0dcd96a655f45b5fa0a1e5b27904c2658aab096e12c65d1a838",
+          "Source": "Skills",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-17",
+          "Key": "d10dfec0d529ba9738422f959b726548d35260e454209a86a3fc525cf8c78420",
+          "Source": "MCP",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-18",
+          "Key": "38bacf88e127eb313fe5f5492453d32e9924d5ad044a35330e2ddb48852dc6f1",
+          "Source": "Agents",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-19",
+          "Key": "9b7bcae444ae9e51e18db166e9e2f2b7f68ea00d76030ef96539cd69fa488448",
+          "Source": "Hooks",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-20",
+          "Key": "9def49fd4c9d839932ddbdfbb6ae2bf0d127d78ff74754f3d92e4ee8fac308d1",
+          "Source": "Rules",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-21",
+          "Key": "bca712ef437666eb5bb627ee7bb5d3a5fd988074e9f646bf23b2b574aa9670ee",
+          "Source": "Permissions",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-22",
+          "Key": "6a71d466e2dc2936f3faffdacafdc8bec4de3e4481895a1aaaf2bc257d680782",
+          "Source": "UI Plugins",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-23",
+          "Key": "9c394a00e0fe63ce1917d176955205c76047a0ce4878bde1e0b97ecd5c4cd151",
+          "Source": "Automations",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-24",
+          "Key": "53574d2ae94985c2355aba551fae76783abe3cbb3558bbbe7661724d034fed8b",
+          "Source": "Context Providers",
+          "Role": "children",
+          "Shape": "lookup"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04406",
+      "Key": "c102c8f7a5ce50a97b747f184201a5e2a92106130a6c601c1a4bb3ae5a83ffa9",
+      "Kind": "ui/menu",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "2e29cd01eef48fb8e659b4f36a9abfbc20d39a5ecaddac852bc0cf30afe2c379",
+          "Source": "Not running",
+          "Role": "tooltip",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04407",
+      "Key": "3a3e49f2e52ab7644596d4989553fbb6094e5cabb31b6269eef8197fa5c87fc3",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "4d5b3ad9a1f1cb4d6bc21bad9a49713ccef0a5b4d6d4b6796ed378ec7d00b7da",
+          "Source": " can now ",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04408",
+      "Key": "9891ecf3f7f96686c2e29d6e2c5ddb54e0b150fc3d7d4e0a5402fd70218dc054",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "50fec7ba9ed476737e37621b53128f46a611d13c9983a6d36adb7ea495a32408",
+          "Source": "Manage permissions",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04409",
+      "Key": "01038cec0b56103b0f20def6d26547e4fba7ed2148b062628023f02012fce1c3",
+      "Kind": "ui/menu",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "bcd23a775896c6633d0b21eb8d3ee083145820a5393ce4a2d59a2892fd117707",
+          "Source": "Workspace",
+          "Role": "label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "30e1284628281ec2fce2824353b43cce18058ca5e9b30a014acddd6ebd86b341",
+          "Source": "Project",
+          "Role": "label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-3",
+          "Key": "dbd65cd0059b3219f394048fc7e3172face8900869c87988415a1356f0875cac",
+          "Source": "New ⟪AGC0⟫...",
+          "Role": "label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04410",
+      "Key": "3e8ba427ec204385ea01e833c00c1987930458fbe7b001aecd11912ceb83070b",
+      "Kind": "ui/menu",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "bfb442b6a7914af222ebdbac07dd31fc858ced2c6f37f1114776580743ecf4e2",
+          "Source": "Workspace",
+          "Role": "label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "3e9c9f76b381158d42d4a8ccdea8d5faf7d7197d551c7a9d50d53b51cbb304ae",
+          "Source": "Project",
+          "Role": "label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-3",
+          "Key": "e41d90911fe31bba82f9033b2f7a2e295c6b148f070f5b71f2909a1175819450",
+          "Source": "Remove from ⟪AGC0⟫",
+          "Role": "label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04411",
+      "Key": "89f294dc3e16b804b37127e179c237367534717b1d9c226478d4ab18a51f51c1",
+      "Kind": "ui/menu",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "e85e6030ec276551f44715f1aed015ce58d365b191f866f144ca6f5c99b55d11",
+          "Source": "Workspace",
+          "Role": "label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "c6cc8b718e384f4c58bae99b3fd20cf2c07c91b6665800592461ab7a1c579669",
+          "Source": "Project",
+          "Role": "label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-3",
+          "Key": "675d84b78996e476964cc31f107cc798002caef5b6449bd23add722babea7bc5",
+          "Source": "Move to ⟪AGC0⟫",
+          "Role": "label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04412",
+      "Key": "fa5e76934ea1677e1bdfb30ced32e8364f31d4e5f3ee85cbfbe5c729179f8fac",
+      "Kind": "ui/menu",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "3a18f268fc33b42f69262489f72e9bdb3f76ee8ae993a637db36376d8e5aa5c4",
+          "Source": "Return to Inbox",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "56dc4ebb12ee3eb88df0cfe692999fbd5d70f6142f4fd9eb6d6820488e69cef6",
+          "Source": "Resolve",
+          "Role": "label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04413",
+      "Key": "d79aabc3bad42acd4d4cc573aff9febf2c059f09db6a480bc32f6f68d9e7c7ce",
+      "Kind": "ui/toast",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "89819770ff1d5d54348657291f95768f5e5c0c5e369b2bb672102a899233a938",
+          "Source": "Moved to Resolved.",
+          "Role": "message",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "57cdb43d248646f01cc649602e03de5c231938b89168c778bd1cf2bfd02d21e9",
+          "Source": "Undo",
+          "Role": "label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04414",
+      "Key": "71bb7e38e4434c0ef28b03dcc6a3de258004afa85332290a766556efd8662d20",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "1e13cfec10e594d189f9aa3f5fb1e9f0a3f9e9560ea6d5e7e9b5d2e66175684c",
+          "Source": "Return to Inbox",
+          "Role": "aria-label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "7031ea812513d35b4fdbfdd34b04ffbfba2b201e0924ccc2b6f55eca4221c964",
+          "Source": "Resolve conversation",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04415",
+      "Key": "c74740dadf3a2596ceea8fadade53a5050f9af7da3ede21daad4978d2455cf0e",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8b2a9d7e835e96b1109084158bfa92513bedef4480189ef2cfcde9a07624e0af",
+          "Source": "Disabled",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04416",
+      "Key": "d0ab710d16bb63c79f15f2a783de2921096a8d69b19c59ca106d20b9d9722e5a",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "455169d2e1f34db44fef17f6e8b8d442fbcf9746514be25ce031eafbc69eef4e",
+          "Source": "SSH Host",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04417",
+      "Key": "7e26a54d5385836fc1c5055eaefdc55f5160cc1ad82e96beeb30f345ca99fc74",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "6b2d0cc71a4e77cc6f32797c349d27023703d50f42eb282b15d16eb9f56f1833",
+          "Source": "Search Hosts…",
+          "Role": "placeholder",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04418",
+      "Key": "c8ebb99cdac72556b51d1f267d2f759a27e963c4b38a99cdbb47bfcaa8484782",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "f59dcf8d8c784023d9d7aab04e19ee93942d4acc963a097179e4bbc1077763d3",
+          "Source": "Remote",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04419",
+      "Key": "692d963da4098c28b68321741bb1f34f2ccb195e6aa5b16b20337e6d4641ac6d",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a63d86967f6c32fdb03f7c13fc097653b1debc52eb65114d3bcacb609a0930b0",
+          "Source": "Cloning locally…",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04420",
+      "Key": "7b719cf22fa7b8ac3776aac5ba9ac17de8ec67ac86477e339b6fdf1dc9744e74",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "2af4e9919256696aa2194c764897d8fef86876fb7f88605749a1d5cace3818ee",
+          "Source": "workspaces",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "81730f76de85b0593cec6d7095d0e238e239457898bd078b45dd5a922ad1feeb",
+          "Source": "projects",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-3",
+          "Key": "c4372fc0769b5d43aa3c0f173f0e3f7746d7204a940c4cefeb8411186ae3e991",
+          "Source": "No remote ⟪AGC0⟫",
+          "Role": "children",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-4",
+          "Key": "63709ea5bd0a36fcc052c44d9e3fc6849a246bed83fb31492dbcd879a23bb4c1",
+          "Source": "No ⟪AGC0⟫ found",
+          "Role": "children",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04421",
+      "Key": "5444d642fdf3283530604401445d72104d2d38f9ea5417c356ba4ba25d313896",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "6e59ff7115666432808f607c463673eca2febc8f6971f4044f7678c8275278c1",
+          "Source": "GitHub Repositories",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04422",
+      "Key": "b51738a26e340d25e46cf961e35475bd30b685d2509b65db112a0183f513540d",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "439cc60e9d39173ea42624683db5f659b861eec0f67e7d432b4ae885ab688ea3",
+          "Source": "New Remote Project",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04423",
+      "Key": "81fef6c546901f1ebd4387980676c9ad4ef3b86f490b0bd6b7c48eefb585f3ae",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "361939e1c7a581f34f647541a7bd6bba473eafe130c18d3652f1795c4852fb44",
+          "Source": "Clone from Remote",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04424",
+      "Key": "bbf289917a200f89f5ddf3f6463539a48d5839bde035fcd1f8bd7db7fc6c9faf",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "fae5cdb2c33081caf300c626bbfe7b2b9b1555a4814c66b172dd3e46391249c3",
+          "Source": "Clone from This Computer",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04425",
+      "Key": "e02cc8b9e28822cdf49c4d17da0508aeecc4903223a8a580e1f7056718a0aefb",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8c4e7b53abe63a22f88e68246a4d23d6816a14ae8c07115779e327419d06dea7",
+          "Source": "Model: ⟪AGC0⟫, ⟪AGC1⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-2",
+          "Key": "25bbf662cf849444f32b3781ecf5db3be9a02df3046db48cf3cd406df0bb21d8",
+          "Source": "Select model, current: ⟪AGC0⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04426",
+      "Key": "e913cbc9f8836997e697e8c911f024d91e297aa202c0dc33d7e7785829074a57",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8b54c5142f8d5220dc371bed73b9182176ba3147be8f7f0f2763367b4589f9d6",
+          "Source": "Cloud conversation",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04427",
+      "Key": "1c024b6e805b3a58a054ca2cfc724464dc035021bcfa83df3840078807944b5b",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "3eb94dea3b6f640b43d6c5cda27de0a4a27cee32441ed316fffb517575bcf6b6",
+          "Source": "Cloud Conversation",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04428",
+      "Key": "ca980496bbd075b4005c2a8c51c2eb46972b36acddbfb51b329346d7cc31a2c4",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "009e2e66cef65c646e4ac00f379015f8653a97c583a262bc575469840bef8f62",
+          "Source": "New Agent",
+          "Role": "title",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "5049b52a44718a37cb559d40fe9b10b3c9ee981787f98da72dada599f4c13ce9",
+          "Source": "New Coordinator",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04429",
+      "Key": "d22ef345278fc124726d0637953f19326a4f17460307c7f1ad26bb6467b7d3ec",
+      "Kind": "ui/input",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "81cbe8cbd8e70395ec55e6641184e623cd0cad4a9cf24b3d0dc4b1fb1240c3c9",
+          "Source": "e.g. Release helper",
+          "Role": "placeholder",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "e03c4c5a46ef3644c754df3a168a947c2c29dc5582f3d5174ee2de6711d845b1",
+          "Source": "Agent name",
+          "Role": "aria-label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "e9bd1f7f908151b19e2ee9856dfdc97a18e7638b8b9962ec5e701594ecd8d72d",
+          "Source": "Coordinator name",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04430",
+      "Key": "22db724d7605e2d0bb5d03d69fd7f26141bd64d7129415ddd76e9b534609fc73",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "c967638241f9e2aae527e5435bf1e9be7798b2d744f0679d4e282fd5a0687327",
+          "Source": "Create Agent",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "8c96787ebd24ca0941c7d50fcb7607183a436a67dca896a633a3966acb9928c4",
+          "Source": "Create Coordinator",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04431",
+      "Key": "5f8ead3c03aa5ed63fcc3bce4818f0601a9d668866fc1d119080dd9635c9d9e5",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "9465be1a624964b3c35aa1cde05fa7136b8b7c3230887a5c7d58992f9baf67c2",
+          "Source": "⟪AGC0⟫, showing ⟪AGC1⟫ of ⟪AGC2⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04432",
+      "Key": "2ecc0d10c91900e3f55d37ba94049cfc185578da4f15d31beadbe8e8a37cd41a",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a34ebb0f87929483243eadd012bddfdb64c7c1681e309232287716b1fc51e4c6",
+          "Source": "Loading messages…",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04433",
+      "Key": "5e772e334017693ea01da8c2acbee76f4f7838f6019ba0aece04d0b95dbff98d",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "c66f9b10df330487e96dba47f649d75c47d3a6eca72476ecd0cae51a2cb8d93f",
+          "Source": "Loading newer messages…",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04434",
+      "Key": "61efe1f4674f76fe1671e01ae33eda150249ef15cb2d491aff460a94c373a4a4",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8c15d29af9c9a4114604a6a3cdc5a9898471e55ddbd3473de5a293b0e224d3e9",
+          "Source": "New agent",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04435",
+      "Key": "0124b076baee1257d21ccbd5e1197d8159ce653d44e24472dbce4f474b986818",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "6326d2ea06049952f20e5d99ece35704339b871c8ac2dcceb683aaac3c6a6880",
+          "Source": "Personal agent running as you",
+          "Role": "description",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "a16fed2b84383b0a9a3c094270ee74bf9b698ca1b0a4e89379a7f47fa178e46f",
+          "Source": "For Me",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04436",
+      "Key": "3368b5ebf480b9001f0b7529cb857ef21482f373b2f1a2ef1d1da6b270e98f87",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "168b052c42c95bf3a74c5589ffbf8b480400ade2a381633b9ffaee7d1773beba",
+          "Source": "Shared agent for your team",
+          "Role": "description",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "73310e710ac6e494e728c77916bea75da332a63b6dccd96db0e9a0ccd8eeac8f",
+          "Source": "For My Team",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04437",
+      "Key": "03ebbb1e32fc17dcfac91ad4206ee4d097f09aa9555f1a0a31b65d930e3fab1d",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "be7b7df792076999f5e96853fe718be8b7f69826f33df9e0df4090b78a3f072f",
+          "Source": "Coordinators Options",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04438",
+      "Key": "466fb0ad26af585544bcc1dbd00e38984786c467b336b96ccb9ac7766773d484",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "93ffc6ace04b8fea8167f2d06c7387a59bc39d44547e66497a6beb3354e59702",
+          "Source": "Show ⟪AGC0⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04439",
+      "Key": "98a8be59d45d1da9717b4cf643f4111254ed2eab7a6ce7baeadd81d56d1e1e53",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8158405ab82b0503789050615bd8f97114c111df711ce800ef961c6f18da3537",
+          "Source": "Working Section",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04440",
+      "Key": "3084362832626164394cf1c84a034d5e7d67428101675fa298b5ef2cdf6b51f5",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "e653ebc51529b821ccbeb8b18b42bebdbb4b75685bd47c7640d44213e58803d4",
+          "Source": "Working Section",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04441",
+      "Key": "614aa72be417690907589a76ad96d9e28789b63d990fbd5e1fc7c556b5b860a9",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "d30bf3615dd75f25758f53ccd0a13c6a26d83407c3c1bc8dc0f644bb9f657fe6",
+          "Source": "Keep running conversations in a separate Working section instead of in the Inbox.",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04442",
+      "Key": "b0788be90bbea5b15ecf6573a9141c1d9ed2656ece583089aa6abe926ea08636",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "d5ab28191d46dfc3eff7fd14b7a604429ebb2a299d386cf609da31ee3cd7b33f",
+          "Source": "Auto-Resolve",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04443",
+      "Key": "9c0644b74ea2db06910c1bf5296a0f6287e9730e944396476f9efd2202e5c460",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "9f1befa3ccc305bd46f6b28e357544c23f88e7430132ae4000be210eb8b5125e",
+          "Source": "Auto-Resolve",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04444",
+      "Key": "380ce81decabbfc0288c456af2fe10b4869c913c5b56dbe53acddd003de125e5",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "40ec784ea7b94670f331b2e31f28c760814979f647abd34a61f120d7531a1e6a",
+          "Source": "7 days",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04445",
+      "Key": "c022a5cec796ade8858038d9e94aa9993c4771b567a17dbeed0d3c33ef2bee3d",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a31c145d5ac2de744ba021b23a28e380554b849b02e47f906939500138d50860",
+          "Source": "Never",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "ca5bd799730bba104b53132fdc7d4333ddbb1b440a54a0a04d993d7dc47ff362",
+          "Source": "3 days",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-3",
+          "Key": "a9df68001b99e4defdb049e8bd2e9944255f807b242a7d1832216f55f5df5fe3",
+          "Source": "7 days",
+          "Role": "children",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-4",
+          "Key": "d938fbbbe111caab12844c5ffef8fb2fcd7c7fd13faab919b5dabd98c9b3f820",
+          "Source": "14 days",
+          "Role": "children",
+          "Shape": "lookup"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04446",
+      "Key": "30dd1d7e90bd7777fa30025480aefdc2cbcced73128efe94608a75b45f601f64",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a6c56f6291e85f32f329324978dac745758bbe481ee81e61996a11ca05d1a2aa",
+          "Source": "Move idle Inbox conversations to Resolved automatically after the selected time.",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04447",
+      "Key": "40bf9675701cc963c03833bce28d26853f9c49eba44ca7031d24db8b72bb71eb",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "21c044d7b8398a674cb17adbd3f7a6ea6d0c6836a0d0eb264c6971cbbac533f6",
+          "Source": "Filters",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04448",
+      "Key": "d432a64bb8e8cae4135b9ba644073b0e4859e49b8e12aabaebba0c6eaf68c99d",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "7d25a88e50b443db35344ffa1d016d09c0076ba3384cf6c44117c8333864fd80",
+          "Source": "Show Automations",
+          "Role": "aria-label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "599b2c9dfbde8ba3e7b4fdafea71d5abf7842788af49ab63005ff254edd25381",
+          "Source": "Show Automations",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04449",
+      "Key": "9d954a58e8e194018f4aa9f5ac6b23de2d4ca365e67a6a6a2815bb03422894db",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "da61e23a3787906fb9d12ebd31d872d3a3c41ba66e049212e9560e8bdb8c7fd7",
+          "Source": "Show Plugins",
+          "Role": "aria-label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "24c7d363d2e6f0b601ff12cefed1e14debf846d8dcf07fb7afca7b2db813cdf7",
+          "Source": "Show Plugins",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04450",
+      "Key": "12772d03131d2955fbfe15d9f3fb0296ad86a69573f87370cd7b5083aa0a375d",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "49016fbb3dc1d7a27a5bc567aedad5bb7222e4820bd30f1ff490db7e7f450abd",
+          "Source": "Subtitle",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04451",
+      "Key": "a26c39ca465d643afd45025c75d38e5dee55eb77f68ccac683cbdb5df5ad3172",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "daadc524865986e1adddc55da55b5a897b234a71f8b50dce0da2a2ca98a39420",
+          "Source": "Subtitle",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04452",
+      "Key": "24e80300aeb867fba14d7ee1bfd23746a9d1396a42f29f15ed102ac4f9ac518e",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "5fb215013536c6fbcf18469658f70f2a3c5fd63d7db24a20969f029aa1feda16",
+          "Source": "Decorations",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04453",
+      "Key": "0b86d94368b5bf383708315b7e84338156ffc0336f5b854c7d1166ce11b573c4",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "f4fffc4cbda2f3cb5d87beacd267430e3ac50206e337e8430e707cc191d0c4aa",
+          "Source": "Auto Pin",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04454",
+      "Key": "36e0d35877a2438898e272a5c51765bd4c13abb4cc97e179d6a2129f82501afa",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "55eabdabbe94d257d63ea05d12736b0c936c832ccee4ba0d348df8e301a7fb73",
+          "Source": "Automatically pin conversations when you send a message. Unpin as needed to keep your Pinned list focused.",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04455",
+      "Key": "1b5a4af75d8bbaa9b135b61a9ac89dc0444d1bd8929b215f9b10cde43d89d39b",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "9c653351aa2267338a2ce1ffec112fb249a3f5450ca3f2247c967174cbf026c3",
+          "Source": "Inbox Mode",
+          "Role": "aria-label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "92067cd0f54bb6ea1e29a09efbb9b977c45f3a2c1b150185890caa4c4fa8890a",
+          "Source": "Inbox Mode",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04456",
+      "Key": "886ed77d6a64d2b30c42ac4eae76234b7de99cd50eda03ec67996f5010574e12",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "fc1c25dcda36adee9052b8ca640371962e485431895b57054e7cd4a3af689738",
+          "Source": "Locked while grouped by Status",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04457",
+      "Key": "244da81c21a99f374badf195f5e95fd5b512fc2356e678f0869a65fa06355c7f",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "fef5c2b11ffc0c687b23a60bcbab1658ac31e1ef4fd87e8bf035467ef32a025b",
+          "Source": "Archived Only",
+          "Role": "aria-label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "c3d99bfb848af562615d5693c00ea293cd2718d9a94faaefcf5111d62bef6d12",
+          "Source": "Archived Only",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04458",
+      "Key": "59c2af1ea873f553dc2d3258fcfa6c858b692b2f8ac7163539fa140fc24c9e66",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "2c17596ecde1de82d67ecc42be190512fba64a2b2a73a662bfc16bba0c960624",
+          "Source": "Resolve",
+          "Role": "content",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04459",
+      "Key": "c0da73ed53f9dc7c0488e76fbc63d7bf03d155a25dc84718ba7fd1fff166cf25",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8364796c42841391c35b7766985905bfa9da2edf19605c61a8b6002c5d46bdc9",
+          "Source": "Return to Inbox",
+          "Role": "content",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04460",
+      "Key": "a760fd302387350ea9306486288505fb3a88da59d0d8785c39ed38253c3d918c",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "7b86efe7de622098ac029a716a78164b5d55843a6552c7282f7d202ee1abbfb5",
+          "Source": "Archive Conversation",
+          "Role": "content",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04461",
+      "Key": "fc9b3c6e06166b7216b206b76467ec5cc231c0969326c56c4ad92f61b03d6cba",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "b6e9181ebd1efb0c5e9939e178b597dd8974c9292a370b9fdf6bb24584aeb5e2",
+          "Source": "Workspace",
+          "Role": "title",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "c94d81f054cd11a0fc4e30d40ac27aa19bade3c2d2926a0fb9248c5e676c0294",
+          "Source": "Project",
+          "Role": "title",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "729dde2dbb27559840e6f04dc7c77f54e1f838c0e4a0d6184187453c1d4dc6d3",
+          "Source": "Remove from ⟪AGC0⟫",
+          "Role": "title",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-4",
+          "Key": "5ff52a7dda6169b0d51296a1339e10cfeeb5c4555ecdb331c16b71ad665b59a6",
+          "Source": "Move Conversation",
+          "Role": "title",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04462",
+      "Key": "8bcc189e5c58a5a5d9fb1c10d5250e0a08d107db9ce3ec78a242c34ca5716659",
+      "Kind": "ui/p",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "7f0793f49a15844e4ba72d79a4257dd707266f477eab70fde39e2dd896f12377",
+          "Source": "workspace",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "e70deb54d6545605813dcca953136f9e8d01a15f0e616a82766d9afd6c007fb9",
+          "Source": "project",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "435c3a2d477579570a739e052a8dca15330e5a8f8fb2757b5d1d1ae4032305e9",
+          "Source": "Remove this conversation from its ⟪AGC0⟫?",
+          "Role": "children",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-4",
+          "Key": "8dc777cc0c23024f041c80e61cfd818751103773d47495d8f0ebb96c20d1d235",
+          "Source": "Move this conversation to \"⟪AGC0⟫\"?",
+          "Role": "children",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04463",
+      "Key": "a490637a9899e65d1aa850f5244a3700cd087a23ecb7e42a4dbc5475d89f828b",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "5b9024e9bdb69d00add9c5da27249a1de368fc2031e617e5bda46300aabdd13e",
+          "Source": "Remove",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "8cbc992006c3c37885334c860826dac9fae8b172db9e47210cda027e9bd6ee10",
+          "Source": "Move",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04464",
+      "Key": "17ab2f3f09ed8ec3e21a7fa0be647ec94b4ac58427e36db837ffb05a964fc651",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "317b0419467bc7f38c31792204398f5953d131a7b43cf7a62b37f9e6aaa47933",
+          "Source": "WSL: ",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04465",
+      "Key": "82506bdd9a0916f123eae725fabf8fac11feb769864d9e6c80fb1c527751ef81",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "48591fefe5c75e76d2211c3e57a31e97e44456028884295725d4393db847ad5c",
+          "Source": "Plugins",
+          "Role": "text",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04466",
+      "Key": "830f052383e3e2ce35698a8628dba65db0e54a198ecff6d81ad5b67a634de911",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "122c519dd238728c7884cb5545b7efa442d725a084f4912c3ca818ae73a44f57",
+          "Source": "Continue as a new conversation",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04467",
+      "Key": "9eb05583ff8e73faff77d7b7b4b6e5b29668135c6c1049969a13072b3552ac87",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8b9281f22c68b374d38533b523464b4faaa0d914c13b0e55e1d334fa886d8819",
+          "Source": "Application Menu",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04468",
+      "Key": "44b5c81732d6bb3ad0ed479a8f2bc96bfa13629909dd38a37a2e505265b82995",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "d15622cf50beee24a00fa8c1f1813e6f2b3e3f3971835c0a5849747598ba4e3b",
+          "Source": "Zoom In",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04469",
+      "Key": "634ffc51a64cfe91dec733435f28afeabca58f0765a6705d07d0e2f02cd1f9fe",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a2f6a0d13f3685d76987b523427988d4bb37fe387d39b2865dfc43df9396f6a0",
+          "Source": "Zoom Out",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04470",
+      "Key": "6950428eb99d0de02715f640c47e87f62ed13f9e52a6fbb2e38f22fa7e0a2d6e",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "51562fc0ddde65408e94d6d551dc253529a881a369a3ebed9714b9cb90b7dcdb",
+          "Source": "Reset Zoom",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04471",
+      "Key": "b3dbf986553b1f44b4377d3b351b7efb2bcb5c72023c8b22203195db7fdc3192",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "0b398ab6a76d19ac8e9d96170f6aca01d3e7a0c36f8875567f89363d1f655b73",
+          "Source": "Version ⟪AGC0⟫",
+          "Role": "children",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04472",
+      "Key": "3490c24bda3973a829bc30dacd5d5a2413cfec80b4135d3101fdada2634dcbea",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "5fa09844b5c84c51ac933fbd6048d93490ea085015e1ded4f5056b6d33acce10",
+          "Source": "Check for Updates",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04473",
+      "Key": "721c5c4df1ae2f360f0a78cef3e7c7d12ae5b212e069898bb3c55aa6d8039f9c",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "82fdfa626b0b8502cb52953d661f3a11e535dbfc16b67e3f9a2005aa1f5c7602",
+          "Source": "Required",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04474",
+      "Key": "d7fd6708115cf5ff7c18223a0e075d7a662cf229718dc36c42c3b18582084b27",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "97086b8aa0954bfc47e326381e75778c28b35ec96f78b4af0dc508f98c1d7273",
+          "Source": "Search by name or username",
+          "Role": "placeholder",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "b64998ae9eadfc65ea0e41a4288871f146c42329e10d3ad45c613b85cecb43ab",
+          "Source": "Search identities",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04475",
+      "Key": "d35a0954998b7ea9041ab313506b912d0bec9245ba8df1b724da7ca56408eddb",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "d950bd30f19d55353657bbf8eefe899076db0c79004d763f5b1878a08e2bdc9c",
+          "Source": "No matching identities",
+          "Role": "emptyMessage",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04476",
+      "Key": "943b8b95596bcb6cf4dabc0e353324dace5e875a08ac861ae94a8a2e4693c674",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "eedd86e4d18db8f71b7db053ee01ee02bcbdc65b9d85d2e1d576d5afcdbc69ea",
+          "Source": "Matches this automation's active identity.",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04477",
+      "Key": "01b2023de6311523acd0e2a51ea775a71232077b4d6c0241cc5d438eede61a6e",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a783f057fa60dd84796e59ec86d47381ab31331501543da5e3bc970d0da6ad10",
+          "Source": "✓ Target set",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04478",
+      "Key": "9fd0c8aadee242f3d9ad8125e4028781e87c50d528e30713fa0b0ba079458056",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "2838ff5e6410e198f8eafa9cfb21a97133a5068eb70b91a9bf04aab90b413ea0",
+          "Source": "— specify at least one user, team, component, or resource (joined with ",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04479",
+      "Key": "d33bcc11f95d68e05986f59c0388c49888835692db94210a326bcae7179bf9ba",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "0c629f1f2db0a7a6adb552ca9ae23de365ae364b24d0b3e09775f289db20bdaf",
+          "Source": "Self",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04480",
+      "Key": "53a338b1502eb7bd15ee7de058c3e0ee4f43341aed3ec2636e1c7cf372fd9a81",
+      "Kind": "ui/div",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "bd7cf58bef329446f0435fc2e270d92df86fb6f96735f89af5b384d574344a74",
+          "Source": "Self-watch target presets",
+          "Role": "aria-label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04481",
+      "Key": "c5e8249a5fcfac40ca45b015b9e309846746e36c6506d13e29be1408684b44ae",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "dd724e747984a8ff201bedbf512685be422592869360aac5dba3f02712d961e9",
+          "Source": "⟪AGC0⟫ (incompatible with current filter)",
+          "Role": "aria-label",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-2",
+          "Key": "6d98b1def657eb21e8dccb4c1cb638bfdb26a19730cc5f1259e05a96c2a922fd",
+          "Source": "⟪AGC0⟫ (excluded by current filter)",
+          "Role": "aria-label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04482",
+      "Key": "8edd958a3e288548dfe455c01622d10631babf3816624b09508f76122a149f3d",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "e974a44b46a055cdbb1cebb5e50298edfc8e6edf195bcf71e97c5d5ee8575874",
+          "Source": "Add target",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "f0722561d74734511ee32bec8a40b2f332aede626f4686a5b6f7d90520411493",
+          "Source": "Add filter",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04483",
+      "Key": "6023e646b8ea4f8b180c3534765f37f2bbc09cf2956abdc857be2e5d659f5ad2",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "f41e04af9791bbf119456553b7055f1e6526e0551a388b114edb0a0e9b494bfd",
+          "Source": "Execution Identity",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04484",
+      "Key": "c006bffc2b59b8c55100ca0fd22a35a3e6c7b47c500416a5d308df74722d2968",
+      "Kind": "ui/span",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "6cc37f507793adc990d50c2d36d98fc8ccb2ab719f1fe42bf7d9d91b90107367",
+          "Source": "from a plugin",
+          "Role": "children",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04485",
+      "Key": "c205633610b0055450c3598f097b43d2b9794ca49be525847b548faa6ffbfd0c",
+      "Kind": "ui/component",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "733d6e1aac6afd890e7605d7dee54109b2206b142e090b135ff2284ac5c3352b",
+          "Source": "Font size",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "4af023f2478fb6c5c5d0e4668fedd5d8a2faf6b0fb7dd5103374a09aacf41186",
+          "Source": "Appears larger on mobile",
+          "Role": "description",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04486",
+      "Key": "ca5ddc164117063fbc98e78096ddd417d315c89eb46cc5dc6c52a05fa020e363",
+      "Kind": "ui/text-direction",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "cff8c310145f2c47dc6dc2878ff03294668c0ca426b28221f303ed661c098c62",
+          "Source": "Switch to default text direction",
+          "Role": "tooltip",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "138927e065302d6102a0e3b283b50809f05eb2427a1bf8f7a6054164b9a6cf9b",
+          "Source": "Switch to RTL text direction",
+          "Role": "tooltip",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04487",
+      "Key": "15f488700bed03a21966ba312f00a71e6a6cddd6610825a1d32ab3c9fab45b8e",
+      "Kind": "ui/turn-selector",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "04d897de1f4d758ef71c8ac4104182dde0d79c0e2a89ab09436d1583bf056104",
+          "Source": "Permissions cannot be changed while the agent is running",
+          "Role": "tooltip",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04488",
+      "Key": "c9590e51e6fa18a1530b88a8b3cd43434f67c3d14007b6cca2f8c9a9a815c917",
+      "Kind": "ui/turn-selector",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "90f211e4c576b373615a31097fa1c756f361d51ec6604114d4c070a1ef7713a7",
+          "Source": "Model cannot be changed while the agent is running",
+          "Role": "tooltip",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04489",
+      "Key": "68c7d9b1cbcb2ecfad858333d03e472b53440d0f6778b2dbb985c4b764651cfd",
+      "Kind": "ui/sidebar-group",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "4adda6bbd2a38bb0979138b8311936f1456ff884d03f2cc6f3d1d43f8d7da00d",
+          "Source": "Inbox",
+          "Role": "label",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "96ddf0828676e73d358e4974fff167c4b889705dcedad08046127c996d626fe9",
+          "Source": "All caught up",
+          "Role": "emptyLabel",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04490",
+      "Key": "59e702a863b36b137c6b3a1d5ffb0ef1e0ec84363485505fb0ceed506a41509c",
+      "Kind": "ui/sidebar-group",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "a72f07627f5e8a8ecb323bea539bacaf201f2d45f49f1ebe09fa9649be798c9d",
+          "Source": "Working",
+          "Role": "label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04491",
+      "Key": "384f124ac5a9553d91bf64c14396b2489a8f7f670e6b93885371b33022c62109",
+      "Kind": "ui/sidebar-group",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "49c9765ee1b4922bf84dcf22ff11cd3e483cd3ceeeee3cdd170587c0df8b3123",
+          "Source": "Resolved",
+          "Role": "label",
+          "Shape": "string"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04492",
+      "Key": "714b377adc4c2c94d620917c4a64ec4bc6c0b8519d4bc58ef2462000eb6de1cd",
+      "Kind": "ui/dictation-reorder",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "deb5e890b33964d3c9c8ef0f4bfb247b42df844d5812dd99b543af2b1c4162f2",
+          "Source": "earlier",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        },
+        {
+          "Id": "text-2",
+          "Key": "3be2ff63d1e84a9b6ba6ba88ff8e391ce6a64b28f3450a8fabf20580e4a1d24c",
+          "Source": "later",
+          "Role": "aria-label",
+          "Shape": "lookup"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04493",
+      "Key": "fb94624eea842c1e2c68811b1d52c4ed558af51d55e481b3fc904c4be1009c8f",
+      "Kind": "ui/queued-waiting-summary",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "1788f8fb9a61eb43033e2f5521c12a1369fea637b4ebd69d4507a7da7277f0be",
+          "Source": "background work",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "5a263382f7df69c9dfc2e3361464fb0d0b5d83581d65c4ec5b1e61d64fcd3164",
+          "Source": "1 subagent",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-3",
+          "Key": "58bb0582c6c3b1da9ea7e4ec44742b1930e616799b1cab195b9c8e89e6219032",
+          "Source": "⟪AGC0⟫ subagents",
+          "Role": "children",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-4",
+          "Key": "db1bf4944e2155de8eab5b8fef43c67028ab50bfd9e0254367fae93d53648a48",
+          "Source": "1 background task",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-5",
+          "Key": "c7b76b5973296fcfd73daca58121743469ea1d58073bb7f7ed27850ad17c470a",
+          "Source": "⟪AGC0⟫ background tasks",
+          "Role": "children",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-6",
+          "Key": "ccd44821fdce07ff7b232e84194cdedd4796645670534d6f35094dd4991db72e",
+          "Source": " and ",
+          "Role": "children",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-7",
+          "Key": "7ea4d4bec56cfdf027c95958a2ec875bfec47f08966f0ac23d49dde9108c7285",
+          "Source": ", +⟪AGC0⟫ more",
+          "Role": "children",
+          "Shape": "template"
+        }
+      ]
     }
   ]
 }

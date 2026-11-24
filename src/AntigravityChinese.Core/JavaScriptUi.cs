@@ -1140,6 +1140,47 @@ public static partial class JavaScriptUi
                 Group(pullRequestTitle, "ui/github-pr-card", [(pullRequestTitle, "title")]);
             if (!desktop && node is ConditionalExpression
                 {
+                    Consequent: StringLiteral { Value: "Switch to default text direction" },
+                    Alternate: StringLiteral { Value: "Switch to RTL text direction" }
+                } textDirection)
+                Group(textDirection, "ui/text-direction", [(textDirection, "tooltip")]);
+            if (!desktop && node is ConditionalExpression
+                {
+                    Consequent: StringLiteral
+                    {
+                        Value: "Model cannot be changed while the agent is running" or "Permissions cannot be changed while the agent is running"
+                    } lockedSelector,
+                    Alternate: UnaryExpression { Operator: Operator.Void }
+                })
+                Group(lockedSelector, "ui/turn-selector", [(lockedSelector, "tooltip")]);
+            if (!desktop && IsFunction(node) && Parameters(node).FirstOrDefault() is ObjectPattern waitingSummary &&
+                waitingSummary.Properties.OfType<AssignmentProperty>().Select(PropertyName).ToHashSet()
+                    .SetEquals(["taskTitles", "subagents"]))
+            {
+                var labels = Walk(node).Where(p => p.Function == node.Start).Select(p => p.Node).Where(value => value switch
+                {
+                    StringLiteral { Value: "background work" or "1 subagent" or "1 background task" or " and " } => true,
+                    TemplateLiteral { Quasis: [var start, var end] } =>
+                        start.Value.Cooked == "" && end.Value.Cooked is " subagents" or " background tasks" ||
+                        start.Value.Cooked == ", +" && end.Value.Cooked == " more",
+                    _ => false
+                });
+                activeFunction = node.Start;
+                Group(node, "ui/queued-waiting-summary", labels.Select(label => (label, "children")));
+                activeFunction = function;
+            }
+            if (!desktop && node is ConditionalExpression
+                {
+                    Test: BinaryExpression { Operator: Operator.StrictEquality, Left: Identifier action, Right: StringLiteral { Value: "remove" } },
+                    Consequent: TemplateLiteral { Quasis: [var removalPrefix, _] },
+                    Alternate: TemplateLiteral { Quasis: [var movePrefix, var moveSeparator, var moveSuffix], Expressions: [_, Identifier direction] }
+                } && removalPrefix.Value.Cooked == "Remove " && movePrefix.Value.Cooked == "Move " &&
+                moveSeparator.Value.Cooked == " " && moveSuffix.Value.Cooked == "" && action.Name == direction.Name)
+                FinishGroup("ui/dictation-reorder", new[] { "earlier", "later" }.Where(source => lookupSeen.Add((direction.Start, source)))
+                    .Select(source => new UiText("", "", file, direction.Start, direction.End, source, "lookup", "aria-label", []))
+                    .ToList());
+            if (!desktop && node is ConditionalExpression
+                {
                     Consequent: TemplateLiteral { Quasis: [var agentPrefix, var agentSeparator, var agentSuffix] },
                     Alternate: TemplateLiteral { Quasis: [var summaryPrefix, var summarySuffix] }
                 } subagentHint && agentPrefix.Value.Cooked == "Open Subagent: " && agentSeparator.Value.Cooked == " (" &&
@@ -1285,6 +1326,16 @@ public static partial class JavaScriptUi
                 if (keys.SetEquals(["id", "label"]) &&
                     PropertyValue(configuration, "id") is StringLiteral { Value: "status-blocked" or "status-in-progress" or "status-idle" })
                     Group(configuration, "ui/sidebar-group", [(PropertyValue(configuration, "label")!, "label")]);
+                if (keys.IsSupersetOf(["label", "dataTitle", "items"]) &&
+                    PropertyValue(configuration, "id") is StringLiteral { Value: "inbox-main" or "inbox-working" or "inbox-resolved" } &&
+                    PropertyValue(configuration, "label") is StringLiteral inboxLabel)
+                {
+                    var emptyLabels = configuration.Properties.OfType<SpreadElement>()
+                        .Select(p => (p.Argument as ConditionalExpression)?.Alternate).OfType<ObjectExpression>()
+                        .Select(p => PropertyValue(p, "emptyLabel")).OfType<StringLiteral>();
+                    Group(configuration, "ui/sidebar-group",
+                        new[] { ((Node)inboxLabel, "label") }.Concat(emptyLabels.Select(label => ((Node)label, "emptyLabel"))));
+                }
                 if (keys.IsSupersetOf(["id", "icon", "title", "message"]))
                 {
                     var cardValues = new List<(Node, string)> { (PropertyValue(configuration, "title")!, "title"), (PropertyValue(configuration, "message")!, "message") };
