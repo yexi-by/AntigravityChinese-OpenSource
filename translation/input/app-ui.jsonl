@@ -4451,3 +4451,5 @@
 {"id":"\u754C\u9762-04491","kind":"ui/sidebar-group","units":[{"id":"text-1","text":"Resolved"}]}
 {"id":"\u754C\u9762-04492","kind":"ui/dictation-reorder","units":[{"id":"text-1","text":"earlier"},{"id":"text-2","text":"later"}]}
 {"id":"\u754C\u9762-04493","kind":"ui/queued-waiting-summary","units":[{"id":"text-1","text":"background work"},{"id":"text-2","text":"1 subagent"},{"id":"text-3","text":"\u27EAAGC0\u27EB subagents"},{"id":"text-4","text":"1 background task"},{"id":"text-5","text":"\u27EAAGC0\u27EB background tasks"},{"id":"text-6","text":" and "},{"id":"text-7","text":", \u002B\u27EAAGC0\u27EB more"}]}
+{"id":"\u754C\u9762-04494","kind":"ui/button","units":[{"id":"text-1","text":"Select model, current: \u27EAAGC0\u27EB. \u27EAAGC1\u27EB"},{"id":"text-2","text":"Select model, current: \u27EAAGC0\u27EB"}]}
+{"id":"\u754C\u9762-04495","kind":"ui/turn-selector","units":[{"id":"text-1","text":"Applies to /btw and messages sent after this turn"},{"id":"text-2","text":"Applies to messages sent after this turn"}]}

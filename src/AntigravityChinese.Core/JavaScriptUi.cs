@@ -1146,13 +1146,17 @@ public static partial class JavaScriptUi
                 Group(textDirection, "ui/text-direction", [(textDirection, "tooltip")]);
             if (!desktop && node is ConditionalExpression
                 {
-                    Consequent: StringLiteral
-                    {
-                        Value: "Model cannot be changed while the agent is running" or "Permissions cannot be changed while the agent is running"
-                    } lockedSelector,
+                    Consequent: var selectorHint,
                     Alternate: UnaryExpression { Operator: Operator.Void }
+                } && selectorHint is StringLiteral
+                {
+                    Value: "Model cannot be changed while the agent is running" or "Permissions cannot be changed while the agent is running"
+                } or ConditionalExpression
+                {
+                    Consequent: StringLiteral { Value: "Applies to /btw and messages sent after this turn" },
+                    Alternate: StringLiteral { Value: "Applies to messages sent after this turn" }
                 })
-                Group(lockedSelector, "ui/turn-selector", [(lockedSelector, "tooltip")]);
+                Group(selectorHint, "ui/turn-selector", [(selectorHint, "tooltip")]);
             if (!desktop && IsFunction(node) && Parameters(node).FirstOrDefault() is ObjectPattern waitingSummary &&
                 waitingSummary.Properties.OfType<AssignmentProperty>().Select(PropertyName).ToHashSet()
                     .SetEquals(["taskTitles", "subagents"]))

@@ -107568,6 +107568,48 @@
           "Shape": "template"
         }
       ]
+    },
+    {
+      "Id": "界面-04494",
+      "Key": "4031e77908cf1967c564559ec497882f0cef1f46682893de99ec8e10edd16372",
+      "Kind": "ui/button",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "5f9a06692dd0a98fd3433a1446dd888a701feedea25d23101a7a62df8e5bf008",
+          "Source": "Select model, current: ⟪AGC0⟫. ⟪AGC1⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        },
+        {
+          "Id": "text-2",
+          "Key": "6bb473bfaaa9e2a978e02bd43ba01d6554a2a4a13373014cb243df127fb0aec3",
+          "Source": "Select model, current: ⟪AGC0⟫",
+          "Role": "aria-label",
+          "Shape": "template"
+        }
+      ]
+    },
+    {
+      "Id": "界面-04495",
+      "Key": "2490554a91c3fbba2695fa3576383e08376bc758713e4f9f00a2f8bdcb3f870f",
+      "Kind": "ui/turn-selector",
+      "Units": [
+        {
+          "Id": "text-1",
+          "Key": "8bc13715f0f1dec9da4af665af093602f2c837ccfb362c47a16e47ca9d88c9b1",
+          "Source": "Applies to /btw and messages sent after this turn",
+          "Role": "tooltip",
+          "Shape": "string"
+        },
+        {
+          "Id": "text-2",
+          "Key": "f38650ecda9c5c3dd9c3ed0175fddc6f0f39e8e1e56507c03142fbb6c560eb36",
+          "Source": "Applies to messages sent after this turn",
+          "Role": "tooltip",
+          "Shape": "string"
+        }
+      ]
     }
   ]
 }

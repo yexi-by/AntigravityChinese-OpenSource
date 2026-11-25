@@ -75271,6 +75271,30 @@
       "Kind": "ui/queued-waiting-summary",
       "Role": "children",
       "Shape": "template"
+    },
+    {
+      "Key": "5f9a06692dd0a98fd3433a1446dd888a701feedea25d23101a7a62df8e5bf008",
+      "Source": "Select model, current: ⟪AGC0⟫. ⟪AGC1⟫",
+      "Translation": "选择模型，当前：⟪AGC0⟫。⟪AGC1⟫",
+      "Kind": "ui/button",
+      "Role": "aria-label",
+      "Shape": "template"
+    },
+    {
+      "Key": "8bc13715f0f1dec9da4af665af093602f2c837ccfb362c47a16e47ca9d88c9b1",
+      "Source": "Applies to /btw and messages sent after this turn",
+      "Translation": "适用于 /btw 以及本轮结束后发送的消息",
+      "Kind": "ui/turn-selector",
+      "Role": "tooltip",
+      "Shape": "string"
+    },
+    {
+      "Key": "f38650ecda9c5c3dd9c3ed0175fddc6f0f39e8e1e56507c03142fbb6c560eb36",
+      "Source": "Applies to messages sent after this turn",
+      "Translation": "适用于本轮结束后发送的消息",
+      "Kind": "ui/turn-selector",
+      "Role": "tooltip",
+      "Shape": "string"
     }
   ],
   "RetainedSources": [

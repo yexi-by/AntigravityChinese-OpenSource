@@ -208,6 +208,9 @@ static void Check2350Display()
     function toolbar(rtl){return rtl?'Switch to default text direction':'Switch to RTL text direction';}
     function locked(running){return [running?'Model cannot be changed while the agent is running':void 0,
       running?'Permissions cannot be changed while the agent is running':void 0];}
+    function modelNote(running,sideQuestion){
+      return running?sideQuestion?'Applies to /btw and messages sent after this turn':'Applies to messages sent after this turn':void 0;
+    }
     function waiting({taskTitles,subagents}){
       const kinds=[];
       if(subagents)kinds.push(subagents===1?'1 subagent':`${subagents} subagents`);
@@ -221,7 +224,8 @@ static void Check2350Display()
     const language=languageControl('中文','earlier');
     console.log(JSON.stringify({shown:sidebar(false),hidden:sidebar(true),directions:[toolbar(false),toolbar(true)],
       running:locked(true),idle:locked(false),summary:waiting({taskTitles:['1 background task'],subagents:2}),
-      languageLabel:language['aria-label'],action:language.onClick()}));
+      languageLabel:language['aria-label'],action:language.onClick(),
+      modelNotes:[modelNote(true,true),modelNote(true,false),modelNote(false,true)]}));
     """;
     var translations = new Dictionary<string, string>
     {
@@ -230,6 +234,8 @@ static void Check2350Display()
         ["Switch to default text direction"] = "恢复默认阅读方向",
         ["Model cannot be changed while the agent is running"] = "智能体运行时无法切换模型",
         ["Permissions cannot be changed while the agent is running"] = "智能体运行时无法更改权限",
+        ["Applies to /btw and messages sent after this turn"] = "适用于 /btw 以及本轮结束后发送的消息",
+        ["Applies to messages sent after this turn"] = "适用于本轮结束后发送的消息",
         ["1 subagent"] = "1 个子智能体", ["⟪AGC0⟫ subagents"] = "⟪AGC0⟫ 个子智能体",
         ["1 background task"] = "1 项后台任务", ["⟪AGC0⟫ background tasks"] = "⟪AGC0⟫ 项后台任务",
         ["background work"] = "后台工作", [" and "] = "和",
@@ -257,6 +263,10 @@ static void Check2350Display()
         "排队消息等待原因漏译，或改动了任务标题。");
     Assert(value.GetProperty("languageLabel").GetString() == "调整 中文：向前移动" &&
         value.GetProperty("action").GetString() == "earlier", "听写语言排序提示漏译，或改动了排序操作。");
+    var notes = value.GetProperty("modelNotes");
+    Assert(notes[0].GetString() == "适用于 /btw 以及本轮结束后发送的消息" &&
+        notes[1].GetString() == "适用于本轮结束后发送的消息" &&
+        notes[2].ValueKind == JsonValueKind.Null, "模型切换提示漏译，或改动了显示条件。");
 }
 static void Check2340Display()
 {
